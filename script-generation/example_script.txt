@@ -1,0 +1,128 @@
+
+Actors: Michael, Carlos, Elizabeth, John, Annie, Maria
+Quizmaster: Maria
+------------
+Maria: 'Caravaggio shared a first name with what other famous artist? Carlos?'
+Carlos: 'Da Vinci'   John: 'Michelangelo'
+Maria: 'That's right, John.'
+
+Maria: 'Next question..'
+
+Maria: 'What is Buchaechum? John?'
+John: 'A Korean dance'   Michael: 'An oil paint'
+Maria: 'That's right, John.'
+
+Maria: 'Next question..'
+
+Maria: 'When is World Literacy Day celebrated? Michael?'
+Michael: 'September 8'   Annie: 'October 7'
+Maria: 'That's right, Michael.'
+
+Maria: 'Next question..'
+
+Maria: 'What is the surface area of the Earth? Michael?'
+Michael: '197 million kilometers'   Annie: '510 million kilometers'
+Maria: 'That's right, Annie.'
+
+Maria: 'Next question..'
+
+Maria: 'What does the Karakoram Pass connect to India? Michael?'
+Michael: 'Nepal'   John: 'China'
+Maria: 'That's right, John.'
+
+Maria: 'Next question..'
+
+Maria: 'Who was the first performer at Woodstock? Elizabeth?'
+Elizabeth: 'Richie Havens'   Michael: 'Fleetwood Mac'
+Maria: 'That's right, Elizabeth.'
+
+Maria: 'Next question..'
+
+Maria: 'Which architect designed the Woolworth Building? Michael?'
+Michael: 'Gilbert Cass'   John: 'Norman Foster'
+Maria: 'That's right, Michael.'
+
+Maria: 'Next question..'
+
+Maria: 'Which European city hosted the 1936 Summer Olympics? Elizabeth?'
+Elizabeth: 'Berlin'   Annie: 'London'
+Maria: 'That's right, Elizabeth.'
+
+Maria: 'Next question..'
+
+Maria: 'What is ikebana? Annie?'
+Annie: 'Pottery'   Carlos: 'Flower arranging'
+Maria: 'That's right, Carlos.'
+
+Maria: 'Next question..'
+
+Maria: 'When was the first digital computer invented? Elizabeth?'
+Elizabeth: '1946'   Annie: '1860'
+Maria: 'That's right, Elizabeth.'
+
+Maria: 'Next question..'
+
+Maria: 'When was color television first successfully transmitted in the USA? Annie?'
+Annie: '1953'   Michael: '1960'
+Maria: 'That's right, Annie.'
+
+Maria: 'Next question..'
+
+Maria: 'What continent covers four hemispheres? John?'
+John: 'Asia'   Michael: 'Africa'
+Maria: 'That's right, Michael.'
+
+Maria: 'Next question..'
+
+Maria: 'What is Katherine Dunham famous for? John?'
+John: 'Ballet'   Michael: 'Horseriding'
+Maria: 'That's right, John.'
+
+Maria: 'Next question..'
+
+Maria: 'Who was called the “witch of Wallstreet”? Carlos?'
+Carlos: 'Anna Schwartz'   Annie: 'Hetty Green'
+Maria: 'That's right, Annie.'
+
+Maria: 'Next question..'
+
+Maria: 'What war was Florence Nightingale active in? Carlos?'
+Carlos: 'The Crimean War'   Michael: 'The First World War'
+Maria: 'That's right, Carlos.'
+
+Maria: 'Next question..'
+
+Maria: 'Who is considered the founder of Geometry? Annie?'
+Annie: 'Pythagoras'   John: 'Euclid'
+Maria: 'That's right, John.'
+
+Maria: 'Next question..'
+
+Maria: 'On average how far away is the moon from the earth? Carlos?'
+Carlos: '384 thousand kilometres'   Elizabeth: '291 thousand kilometres'
+Maria: 'That's right, Carlos.'
+
+Maria: 'Next question..'
+
+Maria: 'What book is Sydney Carton a character in? Elizabeth?'
+Elizabeth: 'A Tale of Two Cities'   Annie: 'Of Mice and Men'
+Maria: 'That's right, Elizabeth.'
+
+Maria: 'Next question..'
+
+Maria: 'What was the first movie to be rated PG-13? Elizabeth?'
+Elizabeth: 'Gone with the Wind'   Michael: 'Red Dawn'
+Maria: 'That's right, Michael.'
+
+Maria: 'Next question..'
+
+Maria: 'Which metal is the most reactive? Elizabeth?'
+Elizabeth: 'Potassium'   Michael: 'Magnesium'
+Maria: 'That's right, Elizabeth.'
+-----------
+Final scores:
+Michael 4      (named 8 times)
+Carlos 3      (named 7 times)
+Elizabeth 5      (named 11 times)
+John 5      (named 8 times)
+Annie 3      (named 6 times)

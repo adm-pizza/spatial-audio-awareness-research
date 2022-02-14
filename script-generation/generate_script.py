@@ -4,6 +4,7 @@ import csv
 from random import shuffle, choices, choice
 
 csv_data = ""
+script = ""
 quizmaster = ""
 contestants = ""
 questions = ""
@@ -63,6 +64,12 @@ def get_questions(filename):
         questions = [Question(row["question"], row["correct_answer"], row["incorrect_answer"]) for row in reader]
     return questions
 
+def my_print(string):
+    global script
+    print(string)
+    script += "\n"+string
+
+
 def main():
     global quizmaster, contestants
 
@@ -76,22 +83,32 @@ def main():
     for i in range(len(contestants)):
         contestants[i].position = i+1
 
-    print("quizmaster: "+quizmaster.name)
+    my_print("Actors: "+', '.join(names))
+
+
+    my_print("Quizmaster: "+quizmaster.name)
+    my_print("------------")
 
     questions = get_questions("trivia.csv")
     shuffle(questions)
     for i in range(19):
         question_loop(questions[i])
-        print("\n"+quizmaster.name+": 'Next question..'\n")
+        my_print("\n"+quizmaster.name+": 'Next question..'\n")
     question_loop(questions[19])
 
-    print("Final scores:")
+    my_print("-----------\nFinal scores:")
     for c in contestants:
-        print(c.name, c.score, "      (named",c.times_named,"times)")
+        my_print(c.name +" "+ str(c.score) + "      (named "+str(c.times_named)+" times)")
 
     #for q in get_questions("trivia.csv"):
     #    print(q)
 
+    write_script_to_file("script.txt")
+
+def write_script_to_file(filename):
+    global script
+    with open(filename, "w") as file:
+        file.write(script)
 
 def question_loop(question):
     global quizmaster, contestants
@@ -124,9 +141,9 @@ def question_loop(question):
         distractor.times_named += 1
         distractor.score += 1
 
-    print(q_statement)
-    print(a_statement+"   "+d_statement)
-    print(f_statement)
+    my_print(q_statement)
+    my_print(a_statement+"   "+d_statement)
+    my_print(f_statement)
 
 
 def select_distractor(position):
