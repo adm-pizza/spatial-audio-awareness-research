@@ -1,41 +1,33 @@
 id,question,correct_answer,incorrect_answer
 1,How long is the longest river in the UK?,354 kilometres,602 kilometres
-2,When was the first digital computer invented?,1946,1860
+2,When was the first digital computer invented?,1946,1960
 3,Where is the oldest tree in the world?,California,Colorado
 4,When is World Literacy Day celebrated?,September 8,October 7
 5,What was invented by James Dewer in 1872?,Thermos flask,Steam pump
-6,When was color television first successfully transmitted in the USA?,1953,1960
-7,What is ikebana?,Flower arranging,Pottery
-8,Which metal is the most reactive?,Potassium,Magnesium
-9,What pigment is mercurial sulfate?,Vermillion,Sienna
-10,On average how far away is the moon from the earth?,384 thousand kilometres,291 thousand kilometres
-11,Which European city hosted the 1936 Summer Olympics?,Berlin,London
-12,What is the tallest mountain in Canada?,Mount Logan,Mount Columbia
-13,How many countries are located in the Southern Hemisphere?,32,35
-14,What color does gold leaf appear if you hold it up to the light?,Green,Orange
-15,"What was the original name of the search engine ""Google""?",BackRub,Yahoo
-16,What is Katherine Dunham famous for?,Ballet,Horseriding
-17,Where are the most Trappist breweries?,Belgium,Denmark
-18,Caravaggio shared a first name with what other famous artist?,Michelangelo,Da Vinci
-19,What was the first movie to be rated PG-13?,Red Dawn,Gone with the Wind
-20,Who was the first Tsar of Russia?,Ivan the Terrible,Catherine the Great
-21,What species of land animal has the largest eyes?,Ostrich,Elephant
-22,What is the surface area of the Earth?,510 million kilometers,197 million kilometers
-23,What Christian denomination was founded in 1738?,Methodist,Anglican
-24,What colour is the Mallow flower?,Purple,Pink
-25,Who was the first to reach the North Pole?,Robert Peary,Sam Mason
-26,Who wrote Flowers for Algernon?,Daniel Keyes,Isaac Asimov
-27,What is the hallux?,The big toe,The wrist
-28,What does the Karakoram Pass connect to India?,China,Nepal
-29,How far is the target in Olympic Archery?,70 metres,80 metres
-30,What book is Sydney Carton a character in?,A Tale of Two Cities,Of Mice and Men
-31,Dendrophobia is the fear of what?,Trees,Teeth
-32,Who is considered the founder of Geometry?,Euclid,Pythagoras
-33,Where Did The Mayflower Set Sail From?,Southampton,Belfast
-34,Who was the first performer at Woodstock?,Richie Havens,Fleetwood Mac
-35,What is Buchaechum?,A Korean dance,An oil paint
-36,What country was previously called Formosa?,Taiwan,Indonesia
-37,What is Groote Schuur Hospital famous for?,The first heart transplant,Open-heart surgery
-38,How many chukkers are there in a polo match?,6,4
-39,Where is the largest bowling alley?,Japan,Minnesota
-40,What continent covers four hemispheres?,Africa,Asia
+6,What pigment is mercurial sulfate?,Vermillion,Sienna
+7,On average how far away is the moon from the earth?,384 thousand kilometres,291 thousand kilometres
+8,Which European city hosted the 1936 Summer Olympics?,Berlin,London
+9,What is the tallest mountain in Canada?,Mount Logan,Mount Columbia
+10,How many countries are in the Southern Hemisphere?,32,35
+11,What color does gold leaf appear if you hold it up to the light?,Green,Red
+12,What is Katherine Dunham famous for?,Ballet,Horseriding
+13,Where are the most Trappist breweries?,Belgium,Denmark
+14,What was the first movie to be rated PG-13?,Red Dawn,Gone with the Wind
+15,Who was the first Tsar of Russia?,Ivan the Terrible,Catherine the Great
+16,What species of land animal has the largest eyes?,Ostrich,Elephant
+17,What is the surface area of the Earth?,510 million kilometers,197 million kilometers
+18,What Christian denomination was founded in 1738?,Methodist,Anglican
+19,What colour is the Mallow flower?,Purple,Pink
+20,Who was the first to reach the North Pole?,Robert Peary,Sam Mason
+21,Who wrote Flowers for Algernon?,Daniel Keyes,Isaac Asimov
+22,What does the Karakoram Pass connect to India?,China,Nepal
+23,How far is the target in Olympic Archery?,70 metres,80 metres
+24,What book is Sydney Carton a character in?,A Tale of Two Cities,Of Mice and Men
+25,Dendrophobia is the fear of what?,Trees,Teeth
+26,Where Did The Mayflower Set Sail From?,Southampton,Belfast
+27,Who was the first performer at Woodstock?,Richie Havens,Fleetwood Mac
+28,What country was previously called Formosa?,Taiwan,Indonesia
+29,What is Groote Schuur Hospital famous for?,The first heart transplant,Open-heart surgery
+30,How many chukkers are there in a polo match?,6,4
+31,Where is the largest bowling alley?,Japan,Minnesota
+32,What continent covers four hemispheres?,Africa,Asia
