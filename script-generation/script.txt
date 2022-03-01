@@ -1,0 +1,225 @@
+
+Quizmaster: Susan
+Contestant 1: Annie
+Contestant 2: Maria
+Contestant 3: John
+Contestant 4: Elizabeth
+Contestant 5: Carlos
+------------
+Susan:
+'Welcome, and thank you for taking part in this experiment.'
+[2-second pause]
+
+'Feel free to get comfortable with the controls, try looking around the room a bit [gesture around the room]. You can ask a researcher if you need help with this.'
+[5-second pause. Quiz master can organise papers]
+
+'The people seated around you here will partake in a quiz, I will be the quiz master. Follow along while this is happening. I will ask a question to a contestant, and two contestants will answer at the same time. I will then say which one of the two was correct. For each question, you are asked to write down the *correct answer* that was given, of the two answers. The answer might be hard to make out; try to write as much of it as you can, or leave it blank if it was too hard to hear at all.'
+
+'Once or twice, the quiz will pause, and you will be asked to answer a few short questions about it before resuming.'
+
+'Don't forget - this isn't a test of your personal knowledge, there's no "right answer". You can stop the experiment at any time.'
+[2-second pause]
+
+
+[Look at contestant to the left] 'Let's do a round of introductions.'
+Annie: 'Hi, my name is Annie.'
+[2-second pause]
+Maria: 'Hi, my name is Maria.'
+[2-second pause]
+John: 'Hi, my name is John.'
+[2-second pause]
+Elizabeth: 'Hi, my name is Elizabeth.'
+[2-second pause]
+Carlos: 'Hi, my name is Carlos.'
+[2-second pause]
+Susan: 'I'm Susan, and I'll be the quiz master this round. [pause]
+Susan: 'Let's begin.'
+
+
+Susan: 'What color does gold leaf appear if you hold it up to the light? Carlos?'
+Carlos: 'I think the answer is-'
+Carlos: 'Green'   Maria: 'Red'
+Susan: 'That's right, Carlos.'
+
+Susan: 'Next question..'
+
+Susan: 'What is Groote Schuur Hospital famous for? John?'
+John: 'I think the answer is-'
+John: 'Open-heart surgery'   Carlos: 'The first heart transplant'
+Susan: 'That's right, Carlos.'
+
+Susan: 'Next question..'
+
+Susan: 'When is World Literacy Day celebrated? Annie?'
+Annie: 'I think the answer is-'
+Annie: 'October 7'   Carlos: 'September 8'
+Susan: 'That's right, Carlos.'
+
+Susan: 'Next question..'
+
+Susan: 'What book is Sydney Carton a character in? Elizabeth?'
+Elizabeth: 'I think the answer is-'
+Elizabeth: 'Of Mice and Men'   Annie: 'A Tale of Two Cities'
+Susan: 'That's right, Annie.'
+
+Susan: 'Next question..'
+
+Susan: 'What continent covers four hemispheres? Annie?'
+Annie: 'I think the answer is-'
+Annie: 'Africa'   Elizabeth: 'Asia'
+Susan: 'That's right, Annie.'
+
+Susan: 'Next question..'
+
+Susan: 'How far is the target in Olympic Archery? Elizabeth?'
+Elizabeth: 'I think the answer is-'
+Elizabeth: '70 metres'   Annie: '80 metres'
+Susan: 'That's right, Elizabeth.'
+
+Susan: 'Next question..'
+
+Susan: 'What Christian denomination was founded in 1738? John?'
+John: 'I think the answer is-'
+John: 'Methodist'   Maria: 'Anglican'
+Susan: 'That's right, John.'
+
+Susan: 'Next question..'
+
+Susan: 'Who was the first Tsar of Russia? Annie?'
+Annie: 'I think the answer is-'
+Annie: 'Ivan the Terrible'   Elizabeth: 'Catherine the Great'
+Susan: 'That's right, Annie.'
+
+Susan: 'Next question..'
+
+Susan: 'What colour is the Mallow flower? John?'
+John: 'I think the answer is-'
+John: 'Purple'   Annie: 'Pink'
+Susan: 'That's right, John.'
+
+Susan: 'Next question..'
+
+Susan: 'Dendrophobia is the fear of what? Maria?'
+Maria: 'I think the answer is-'
+Maria: 'Trees'   John: 'Teeth'
+Susan: 'That's right, Maria.'
+Susan: 'That's the end of the round. Thank you all for playing.'
+-----------
+Final scores:
+Annie 3      (named 6 times)
+Maria 1      (named 2 times)
+John 2      (named 5 times)
+Elizabeth 1      (named 3 times)
+Carlos 3      (named 4 times)
+Quizmaster: Paul
+Contestant 1: Carol
+Contestant 2: Emma
+Contestant 3: Megan
+Contestant 4: Amy
+Contestant 5: Michael
+------------
+Paul:
+'Welcome, and thank you for taking part in this experiment.'
+[2-second pause]
+
+'Feel free to get comfortable with the controls, try looking around the room a bit [gesture around the room]. You can ask a researcher if you need help with this.'
+[5-second pause. Quiz master can organise papers]
+
+'The people seated around you here will partake in a quiz, I will be the quiz master. Follow along while this is happening. I will ask a question to a contestant, and two contestants will answer at the same time. I will then say which one of the two was correct. For each question, you are asked to write down the *correct answer* that was given, of the two answers. The answer might be hard to make out; try to write as much of it as you can, or leave it blank if it was too hard to hear at all.'
+
+'Once or twice, the quiz will pause, and you will be asked to answer a few short questions about it before resuming.'
+
+'Don't forget - this isn't a test of your personal knowledge, there's no "right answer". You can stop the experiment at any time.'
+[2-second pause]
+
+
+[Look at contestant to the left] 'Let's do a round of introductions.'
+Carol: 'Hi, my name is Carol.'
+[2-second pause]
+Emma: 'Hi, my name is Emma.'
+[2-second pause]
+Megan: 'Hi, my name is Megan.'
+[2-second pause]
+Amy: 'Hi, my name is Amy.'
+[2-second pause]
+Michael: 'Hi, my name is Michael.'
+[2-second pause]
+Paul: 'I'm Paul, and I'll be the quiz master this round. [pause]
+Paul: 'Let's begin.'
+
+
+Paul: 'What species of land animal has the largest eyes? Amy?'
+Amy: 'I think the answer is-'
+Amy: 'Elephant'   Carol: 'Ostrich'
+Paul: 'That's right, Carol.'
+
+Paul: 'Next question..'
+
+Paul: 'What is Katherine Dunham famous for? Michael?'
+Michael: 'I think the answer is-'
+Michael: 'Ballet'   Emma: 'Horseriding'
+Paul: 'That's right, Michael.'
+
+Paul: 'Next question..'
+
+Paul: 'On average how far away is the moon from the earth? Michael?'
+Michael: 'I think the answer is-'
+Michael: '291 thousand kilometres'   Amy: '384 thousand kilometres'
+Paul: 'That's right, Amy.'
+
+Paul: 'Next question..'
+
+Paul: 'Who was the first performer at Woodstock? Carol?'
+Carol: 'I think the answer is-'
+Carol: 'Richie Havens'   Emma: 'Fleetwood Mac'
+Paul: 'That's right, Carol.'
+
+Paul: 'Next question..'
+
+Paul: 'Where is the oldest tree in the world? Megan?'
+Megan: 'I think the answer is-'
+Megan: 'Colorado'   Emma: 'California'
+Paul: 'That's right, Emma.'
+
+Paul: 'Next question..'
+
+Paul: 'How long is the longest river in the UK? Carol?'
+Carol: 'I think the answer is-'
+Carol: '602 kilometres'   Amy: '354 kilometres'
+Paul: 'That's right, Amy.'
+
+Paul: 'Next question..'
+
+Paul: 'What pigment is mercurial sulfate? Carol?'
+Carol: 'I think the answer is-'
+Carol: 'Vermillion'   Amy: 'Sienna'
+Paul: 'That's right, Carol.'
+
+Paul: 'Next question..'
+
+Paul: 'What is the tallest mountain in Canada? Emma?'
+Emma: 'I think the answer is-'
+Emma: 'Mount Logan'   Carol: 'Mount Columbia'
+Paul: 'That's right, Emma.'
+
+Paul: 'Next question..'
+
+Paul: 'Who wrote Flowers for Algernon? Michael?'
+Michael: 'I think the answer is-'
+Michael: 'Daniel Keyes'   Emma: 'Isaac Asimov'
+Paul: 'That's right, Michael.'
+
+Paul: 'Next question..'
+
+Paul: 'How many countries are in the Southern Hemisphere? Megan?'
+Megan: 'I think the answer is-'
+Megan: '35'   Michael: '32'
+Paul: 'That's right, Michael.'
+Paul: 'That's the end of the round. Thank you all for playing.'
+-----------
+Final scores:
+Carol 3      (named 6 times)
+Emma 2      (named 3 times)
+Megan 0      (named 2 times)
+Amy 2      (named 3 times)
+Michael 3      (named 6 times)
