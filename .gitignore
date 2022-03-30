@@ -2,4 +2,5 @@
 *.webm
 *.webm.meta
 *.mp4.meta
-
+*/Builds/**
+Builds/**

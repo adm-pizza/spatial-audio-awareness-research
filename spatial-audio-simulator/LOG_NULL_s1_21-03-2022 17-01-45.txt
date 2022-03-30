@@ -1,0 +1,74 @@
+[21/03/2022 17:01:13:231] Warning: No test parameters detected, randomly generating instead
+[21/03/2022 17:01:13:231] Participant ID: -1
+[21/03/2022 17:01:13:231] Session: Second
+[21/03/2022 17:01:13:231] Scene: Scene 1
+[21/03/2022 17:01:13:231] Audio: Spatial
+[21/03/2022 17:01:13:232] Loading video from file: /home/rail/Documents/spatial-audio-awareness-research/spatial-audio-simulator/Scene1.webm
+[21/03/2022 17:01:13:233] Got SAGAT times: 240s and 315s
+[21/03/2022 17:01:18:974] Video time: 5
+[21/03/2022 17:01:23:973] Video time: 10
+[21/03/2022 17:01:28:981] Video time: 15
+[21/03/2022 17:01:33:973] Video time: 20
+[21/03/2022 17:01:34:11] right pressed
+[21/03/2022 17:01:34:94] Camera angle: 5.114348
+[21/03/2022 17:01:34:169] Camera angle: 10.28134
+[21/03/2022 17:01:34:169] right released
+[21/03/2022 17:01:38:961] Video time: 25
+[21/03/2022 17:01:39:590] right pressed
+[21/03/2022 17:01:39:660] Camera angle: 15.32909
+[21/03/2022 17:01:39:732] Camera angle: 20.52363
+[21/03/2022 17:01:39:811] Camera angle: 25.89999
+[21/03/2022 17:01:39:890] Camera angle: 31.24063
+[21/03/2022 17:01:39:894] right released
+[21/03/2022 17:01:40:192] right pressed
+[21/03/2022 17:01:40:244] Camera angle: 36.31544
+[21/03/2022 17:01:40:322] Camera angle: 41.33218
+[21/03/2022 17:01:40:391] right released
+[21/03/2022 17:01:40:409] Camera angle: 46.35287
+[21/03/2022 17:01:41:161] left pressed
+[21/03/2022 17:01:41:244] Camera angle: 41.12294
+[21/03/2022 17:01:41:319] Camera angle: 35.98131
+[21/03/2022 17:01:41:385] Camera angle: 30.86772
+[21/03/2022 17:01:41:463] Camera angle: 25.62775
+[21/03/2022 17:01:41:534] Camera angle: 20.52875
+[21/03/2022 17:01:41:614] Camera angle: 15.28208
+[21/03/2022 17:01:41:692] Camera angle: 9.78688
+[21/03/2022 17:01:41:760] Camera angle: 4.657596
+[21/03/2022 17:01:41:837] Camera angle: 359.2957
+[21/03/2022 17:01:41:915] Camera angle: 354.2474
+[21/03/2022 17:01:41:984] Camera angle: 349.1169
+[21/03/2022 17:01:42:52] Camera angle: 344.1047
+[21/03/2022 17:01:42:127] Camera angle: 339.0538
+[21/03/2022 17:01:42:198] Camera angle: 333.9233
+[21/03/2022 17:01:42:278] Camera angle: 328.6307
+[21/03/2022 17:01:42:347] Camera angle: 323.4532
+[21/03/2022 17:01:42:423] Camera angle: 318.1291
+[21/03/2022 17:01:42:498] Camera angle: 312.8745
+[21/03/2022 17:01:42:572] Camera angle: 307.6863
+[21/03/2022 17:01:42:648] Camera angle: 302.3708
+[21/03/2022 17:01:42:719] left released
+[21/03/2022 17:01:43:112] right pressed
+[21/03/2022 17:01:43:262] Camera angle: 307.6304
+[21/03/2022 17:01:43:319] right released
+[21/03/2022 17:01:43:719] right pressed
+[21/03/2022 17:01:43:730] Camera angle: 312.6357
+[21/03/2022 17:01:43:809] Camera angle: 317.9684
+[21/03/2022 17:01:43:884] Camera angle: 323.1751
+[21/03/2022 17:01:43:964] Camera angle: 328.4703
+[21/03/2022 17:01:43:973] Video time: 30
+[21/03/2022 17:01:44:45] Camera angle: 333.812
+[21/03/2022 17:01:44:45] right released
+[21/03/2022 17:01:44:182] right pressed
+[21/03/2022 17:01:44:263] Camera angle: 339.0254
+[21/03/2022 17:01:44:263] right released
+[21/03/2022 17:01:44:378] right pressed
+[21/03/2022 17:01:44:441] right released
+[21/03/2022 17:01:44:469] Camera angle: 344.0654
+[21/03/2022 17:01:44:562] right pressed
+[21/03/2022 17:01:44:614] right released
+[21/03/2022 17:01:44:730] right pressed
+[21/03/2022 17:01:44:735] Camera angle: 349.2724
+[21/03/2022 17:01:44:780] right released
+[21/03/2022 17:01:44:866] right pressed
+[21/03/2022 17:01:44:895] Camera angle: 354.4315
+[21/03/2022 17:01:44:949] right released

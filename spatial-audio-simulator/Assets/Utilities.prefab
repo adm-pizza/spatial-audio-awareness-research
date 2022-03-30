@@ -1,0 +1,222 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5266532197025791377
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5266532197025791378}
+  - component: {fileID: 5266532197025791379}
+  - component: {fileID: 5266532197025791376}
+  - component: {fileID: 5266532197025791389}
+  m_Layer: 0
+  m_Name: Utilities
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5266532197025791378
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5266532197025791377}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 813.648, y: 154.9812, z: 82.53195}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5266532197025791379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5266532197025791377}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0422b9c5a2a3dc3896f5b452867a6a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  outfile: 
+  log: 1
+  wroteOut: 0
+--- !u!114 &5266532197025791376
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5266532197025791377}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef70b54bcf53ebb8e888c29f470392ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  logQuestionWhileHappening: 1
+  clip1Selected: 0
+  clip1:
+    time:
+    - 104
+    - 131
+    - 157
+    - 182
+    - 205
+    - 231
+    - 257
+    - 281
+    - 306
+    - 330
+    question:
+    - Which European city hosted the 1936 Summer Olympics
+    - When is World Literacy Day celebrated
+    - How far is the target in Olympic Archery
+    - What was invented by James Dewer in 1872
+    - Where is the largest bowlilng alley
+    - Who was the first Tsar of Russia
+    - Where is the oldest tree in the world
+    - What is the tallest mountain in Canada
+    - Who wrote Flowers for Algernon
+    - What colour is the Mallow flower
+    target:
+    - Annie
+    - John
+    - John
+    - John
+    - Elizabeth
+    - Susan
+    - Elizabeth
+    - Annie
+    - Elizabeth
+    - Susan
+    distractor:
+    - Maria
+    - Susan
+    - Annie
+    - Susan
+    - Maria
+    - John
+    - Maria
+    - John
+    - Maria
+    - John
+    targetAnswer:
+    - London
+    - October 7
+    - 70 metres
+    - Steam pump
+    - Japan
+    - Ivan the Terrible
+    - Colorado
+    - Mount Columbia
+    - Daniel Keyes
+    - Pink
+    distractorAnswer:
+    - Berlin
+    - September 8
+    - 80 metres
+    - Thermos flask
+    - Minnesota
+    - Catherine the Great
+    - California
+    - Mount Logan
+    - Isaac Asimov
+    - Purple
+    targetCorrect: 00000100010100000100
+  trialDifference1: 92
+  clip2:
+    time:
+    - 97
+    - 118
+    - 140
+    - 161
+    - 181
+    - 200
+    - 221
+    - 239
+    - 260
+    - 280
+    question:
+    - What country was previously called Formosa
+    - How many chukkers are there in a polo match?
+    - Dendrophobia is fear of what
+    - What was the first movie to be rated PG-13
+    - What is the surface area of the Earth?
+    - When was the first digital computer invented
+    - What species of land animal has the largest eyes
+    - Who was the first performer at Woodstock
+    - Where are the most Trappist breweries
+    - How many countries are there in the Southern Hemisphere
+    target:
+    - Amy
+    - Emma
+    - Carol
+    - Michael
+    - Paul
+    - Amy
+    - Paul
+    - Emma
+    - Michael
+    - Emma
+    distractor:
+    - Paul
+    - Michael
+    - Michael
+    - Carol
+    - Emma
+    - Michael
+    - Emma
+    - Paul
+    - Carol
+    - Paul
+    targetAnswer:
+    - Taiwan
+    - 4
+    - Trees
+    - Gone with the Wind
+    - 510 million km
+    - 1960
+    - Elephant
+    - Fleetwood Mac
+    - Denmark
+    - 35
+    distractorAnswer:
+    - Indonesia
+    - 6
+    - Teeth
+    - Red Dawn
+    - 197 million km
+    - 1946
+    - Ostrich
+    - Richie Havens
+    - Belgium
+    - 32
+    targetCorrect: 01000100010000000000
+  trialDifference2: 86
+  currentClip:
+    time: []
+    question: []
+    target: []
+    distractor: []
+    targetAnswer: []
+    distractorAnswer: []
+    targetCorrect: 
+--- !u!114 &5266532197025791389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5266532197025791377}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0eabba82bdd0e084b89963daa076405, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

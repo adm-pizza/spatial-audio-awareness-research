@@ -1,0 +1,7 @@
+[21/03/2022 16:59:02:652] Warning: No test parameters detected, randomly generating instead
+[21/03/2022 16:59:02:652] Participant ID: -1
+[21/03/2022 16:59:02:652] Session: Second
+[21/03/2022 16:59:02:652] Scene: Scene 1
+[21/03/2022 16:59:02:653] Audio: Mono
+[21/03/2022 16:59:02:653] Loading video from file: /home/rail/Documents/spatial-audio-awareness-research/spatial-audio-simulator/Scene1.webm
+[21/03/2022 16:59:02:654] Got SAGAT times: 215s and 290s

@@ -1,12 +1,12 @@
 
-Quizmaster: Susan
-Contestant 1: Annie
-Contestant 2: Maria
-Contestant 3: John
-Contestant 4: Elizabeth
-Contestant 5: Carlos
+Quizmaster: Carlos
+Contestant 1: John
+Contestant 2: Elizabeth
+Contestant 3: Annie
+Contestant 4: Susan
+Contestant 5: Maria
 ------------
-Susan:
+Carlos:
 'Welcome, and thank you for taking part in this experiment.'
 [2-second pause]
 
@@ -22,103 +22,103 @@ Susan:
 
 
 [Look at contestant to the left] 'Let's do a round of introductions.'
-Annie: 'Hi, my name is Annie.'
-[2-second pause]
-Maria: 'Hi, my name is Maria.'
-[2-second pause]
 John: 'Hi, my name is John.'
 [2-second pause]
 Elizabeth: 'Hi, my name is Elizabeth.'
 [2-second pause]
-Carlos: 'Hi, my name is Carlos.'
+Annie: 'Hi, my name is Annie.'
 [2-second pause]
-Susan: 'I'm Susan, and I'll be the quiz master this round. [pause]
-Susan: 'Let's begin.'
+Susan: 'Hi, my name is Susan.'
+[2-second pause]
+Maria: 'Hi, my name is Maria.'
+[2-second pause]
+Carlos: 'I'm Carlos, and I'll be the quiz master this round. [pause]
+Carlos: 'Let's begin.'
 
 
-Susan: 'What color does gold leaf appear if you hold it up to the light? Carlos?'
-Carlos: 'I think the answer is-'
-Carlos: 'Green'   Maria: 'Red'
-Susan: 'That's right, Carlos.'
-
-Susan: 'Next question..'
-
-Susan: 'What is Groote Schuur Hospital famous for? John?'
-John: 'I think the answer is-'
-John: 'Open-heart surgery'   Carlos: 'The first heart transplant'
-Susan: 'That's right, Carlos.'
-
-Susan: 'Next question..'
-
-Susan: 'When is World Literacy Day celebrated? Annie?'
+Carlos: 'Which European city hosted the 1936 Summer Olympics? Annie?'
 Annie: 'I think the answer is-'
-Annie: 'October 7'   Carlos: 'September 8'
-Susan: 'That's right, Carlos.'
+Annie: 'London'   Maria: 'Berlin'
+Carlos: 'That's right, Maria.'
 
-Susan: 'Next question..'
+Carlos: 'Next question..'
 
-Susan: 'What book is Sydney Carton a character in? Elizabeth?'
+Carlos: 'How far is the target in Olympic Archery? John?'
+John: 'I think the answer is-'
+John: '70 metres'   Annie: '80 metres'
+Carlos: 'That's right, John.'
+
+Carlos: 'Next question..'
+
+Carlos: 'When is World Literacy Day celebrated? John?'
+John: 'I think the answer is-'
+John: 'October 7'   Susan: 'September 8'
+Carlos: 'That's right, Susan.'
+
+Carlos: 'Next question..'
+
+Carlos: 'What was invented by James Dewer in 1872? John?'
+John: 'I think the answer is-'
+John: 'Steam pump'   Susan: 'Thermos flask'
+Carlos: 'That's right, Susan.'
+
+Carlos: 'Next question..'
+
+Carlos: 'Where is the largest bowling alley? Elizabeth?'
 Elizabeth: 'I think the answer is-'
-Elizabeth: 'Of Mice and Men'   Annie: 'A Tale of Two Cities'
-Susan: 'That's right, Annie.'
+Elizabeth: 'Japan'   Maria: 'Minnesota'
+Carlos: 'That's right, Elizabeth.'
 
-Susan: 'Next question..'
+Carlos: 'Next question..'
 
-Susan: 'What continent covers four hemispheres? Annie?'
-Annie: 'I think the answer is-'
-Annie: 'Africa'   Elizabeth: 'Asia'
-Susan: 'That's right, Annie.'
+Carlos: 'Who was the first Tsar of Russia? Susan?'
+Susan: 'I think the answer is-'
+Susan: 'Ivan the Terrible'   John: 'Catherine the Great'
+Carlos: 'That's right, Susan.'
 
-Susan: 'Next question..'
+Carlos: 'Next question..'
 
-Susan: 'How far is the target in Olympic Archery? Elizabeth?'
+Carlos: 'Where is the oldest tree in the world? Elizabeth?'
 Elizabeth: 'I think the answer is-'
-Elizabeth: '70 metres'   Annie: '80 metres'
-Susan: 'That's right, Elizabeth.'
+Elizabeth: 'Colorado'   Maria: 'California'
+Carlos: 'That's right, Maria.'
 
-Susan: 'Next question..'
+Carlos: 'Next question..'
 
-Susan: 'What Christian denomination was founded in 1738? John?'
-John: 'I think the answer is-'
-John: 'Methodist'   Maria: 'Anglican'
-Susan: 'That's right, John.'
-
-Susan: 'Next question..'
-
-Susan: 'Who was the first Tsar of Russia? Annie?'
+Carlos: 'What is the tallest mountain in Canada? Annie?'
 Annie: 'I think the answer is-'
-Annie: 'Ivan the Terrible'   Elizabeth: 'Catherine the Great'
-Susan: 'That's right, Annie.'
+Annie: 'Mount Columbia'   John: 'Mount Logan'
+Carlos: 'That's right, John.'
 
-Susan: 'Next question..'
+Carlos: 'Next question..'
 
-Susan: 'What colour is the Mallow flower? John?'
-John: 'I think the answer is-'
-John: 'Purple'   Annie: 'Pink'
-Susan: 'That's right, John.'
+Carlos: 'Who wrote Flowers for Algernon? Elizabeth?'
+Elizabeth: 'I think the answer is-'
+Elizabeth: 'Daniel Keyes'   Maria: 'Isaac Asimov'
+Carlos: 'That's right, Elizabeth.'
 
-Susan: 'Next question..'
+Carlos: 'Next question..'
 
-Susan: 'Dendrophobia is the fear of what? Maria?'
-Maria: 'I think the answer is-'
-Maria: 'Trees'   John: 'Teeth'
-Susan: 'That's right, Maria.'
-Susan: 'That's the end of the round. Thank you all for playing.'
+Carlos: 'What colour is the Mallow flower? Susan?'
+Susan: 'I think the answer is-'
+Susan: 'Pink'   John: 'Purple'
+Carlos: 'That's right, John.'
+Carlos: 'That's the end of the round. Thank you all for playing.'
 -----------
 Final scores:
-Annie 3      (named 6 times)
-Maria 1      (named 2 times)
-John 2      (named 5 times)
-Elizabeth 1      (named 3 times)
-Carlos 3      (named 4 times)
-Quizmaster: Paul
-Contestant 1: Carol
+John 3      (named 6 times)
+Elizabeth 2      (named 5 times)
+Annie 0      (named 2 times)
+Susan 3      (named 5 times)
+Maria 2      (named 2 times)
+Quizmaster: Michael
+Contestant 1: Megan
 Contestant 2: Emma
-Contestant 3: Megan
-Contestant 4: Amy
-Contestant 5: Michael
+Contestant 3: Amy
+Contestant 4: Carol
+Contestant 5: Paul
 ------------
-Paul:
+Michael:
 'Welcome, and thank you for taking part in this experiment.'
 [2-second pause]
 
@@ -134,92 +134,92 @@ Paul:
 
 
 [Look at contestant to the left] 'Let's do a round of introductions.'
-Carol: 'Hi, my name is Carol.'
+Megan: 'Hi, my name is Megan.'
 [2-second pause]
 Emma: 'Hi, my name is Emma.'
 [2-second pause]
-Megan: 'Hi, my name is Megan.'
-[2-second pause]
 Amy: 'Hi, my name is Amy.'
 [2-second pause]
-Michael: 'Hi, my name is Michael.'
+Carol: 'Hi, my name is Carol.'
 [2-second pause]
-Paul: 'I'm Paul, and I'll be the quiz master this round. [pause]
-Paul: 'Let's begin.'
+Paul: 'Hi, my name is Paul.'
+[2-second pause]
+Michael: 'I'm Michael, and I'll be the quiz master this round. [pause]
+Michael: 'Let's begin.'
 
 
-Paul: 'What species of land animal has the largest eyes? Amy?'
+Michael: 'What country was previously called Formosa? Amy?'
 Amy: 'I think the answer is-'
-Amy: 'Elephant'   Carol: 'Ostrich'
-Paul: 'That's right, Carol.'
+Amy: 'Taiwan'   Paul: 'Indonesia'
+Michael: 'That's right, Amy.'
 
-Paul: 'Next question..'
+Michael: 'Next question..'
 
-Paul: 'What is Katherine Dunham famous for? Michael?'
-Michael: 'I think the answer is-'
-Michael: 'Ballet'   Emma: 'Horseriding'
-Paul: 'That's right, Michael.'
+Michael: 'How many chukkers are there in a polo match? Amy?'
+Amy: 'I think the answer is-'
+Amy: '4'   Megan: '6'
+Michael: 'That's right, Megan.'
 
-Paul: 'Next question..'
+Michael: 'Next question..'
 
-Paul: 'On average how far away is the moon from the earth? Michael?'
-Michael: 'I think the answer is-'
-Michael: '291 thousand kilometres'   Amy: '384 thousand kilometres'
-Paul: 'That's right, Amy.'
-
-Paul: 'Next question..'
-
-Paul: 'Who was the first performer at Woodstock? Carol?'
+Michael: 'Dendrophobia is the fear of what? Carol?'
 Carol: 'I think the answer is-'
-Carol: 'Richie Havens'   Emma: 'Fleetwood Mac'
-Paul: 'That's right, Carol.'
+Carol: 'Trees'   Megan: 'Teeth'
+Michael: 'That's right, Carol.'
 
-Paul: 'Next question..'
+Michael: 'Next question..'
 
-Paul: 'Where is the oldest tree in the world? Megan?'
+Michael: 'What was the first movie to be rated PG-13? Megan?'
 Megan: 'I think the answer is-'
-Megan: 'Colorado'   Emma: 'California'
-Paul: 'That's right, Emma.'
+Megan: 'Gone with the Wind'   Carol: 'Red Dawn'
+Michael: 'That's right, Carol.'
 
-Paul: 'Next question..'
+Michael: 'Next question..'
 
-Paul: 'How long is the longest river in the UK? Carol?'
-Carol: 'I think the answer is-'
-Carol: '602 kilometres'   Amy: '354 kilometres'
-Paul: 'That's right, Amy.'
+Michael: 'What is the surface area of the Earth? Paul?'
+Paul: 'I think the answer is-'
+Paul: '510 million kilometers'   Emma: '197 million kilometers'
+Michael: 'That's right, Paul.'
 
-Paul: 'Next question..'
+Michael: 'Next question..'
 
-Paul: 'What pigment is mercurial sulfate? Carol?'
-Carol: 'I think the answer is-'
-Carol: 'Vermillion'   Amy: 'Sienna'
-Paul: 'That's right, Carol.'
+Michael: 'When was the first digital computer invented? Amy?'
+Amy: 'I think the answer is-'
+Amy: '1960'   Megan: '1946'
+Michael: 'That's right, Megan.'
 
-Paul: 'Next question..'
+Michael: 'Next question..'
 
-Paul: 'What is the tallest mountain in Canada? Emma?'
+Michael: 'What species of land animal has the largest eyes? Paul?'
+Paul: 'I think the answer is-'
+Paul: 'Elephant'   Emma: 'Ostrich'
+Michael: 'That's right, Emma.'
+
+Michael: 'Next question..'
+
+Michael: 'Who was the first performer at Woodstock? Emma?'
 Emma: 'I think the answer is-'
-Emma: 'Mount Logan'   Carol: 'Mount Columbia'
-Paul: 'That's right, Emma.'
+Emma: 'Fleetwood Mac'   Paul: 'Richie Havens'
+Michael: 'That's right, Paul.'
 
-Paul: 'Next question..'
+Michael: 'Next question..'
 
-Paul: 'Who wrote Flowers for Algernon? Michael?'
-Michael: 'I think the answer is-'
-Michael: 'Daniel Keyes'   Emma: 'Isaac Asimov'
-Paul: 'That's right, Michael.'
-
-Paul: 'Next question..'
-
-Paul: 'How many countries are in the Southern Hemisphere? Megan?'
+Michael: 'Where are the most Trappist breweries? Megan?'
 Megan: 'I think the answer is-'
-Megan: '35'   Michael: '32'
-Paul: 'That's right, Michael.'
-Paul: 'That's the end of the round. Thank you all for playing.'
+Megan: 'Denmark'   Carol: 'Belgium'
+Michael: 'That's right, Carol.'
+
+Michael: 'Next question..'
+
+Michael: 'How many countries are in the Southern Hemisphere? Emma?'
+Emma: 'I think the answer is-'
+Emma: '35'   Paul: '32'
+Michael: 'That's right, Paul.'
+Michael: 'That's the end of the round. Thank you all for playing.'
 -----------
 Final scores:
-Carol 3      (named 6 times)
-Emma 2      (named 3 times)
-Megan 0      (named 2 times)
-Amy 2      (named 3 times)
-Michael 3      (named 6 times)
+Megan 2      (named 4 times)
+Emma 1      (named 3 times)
+Amy 1      (named 4 times)
+Carol 3      (named 4 times)
+Paul 3      (named 5 times)
