@@ -1,0 +1,4 @@
+06/04
+
+- slightly laggy experience
+- discard Participant 5's information "LOG_004..." very laggy 

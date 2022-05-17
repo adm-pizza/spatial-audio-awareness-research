@@ -1,0 +1,5 @@
+SAGAT
+performance
+time_in_motion
+angle_variance
+time_looking_at_speaker

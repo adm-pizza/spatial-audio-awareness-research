@@ -1,0 +1,9 @@
+[11/04/2022 10:22:52:415] Participant ID: 13
+[11/04/2022 10:22:52:415] Session: Actual
+[11/04/2022 10:22:52:415] Scene: Scene 2
+[11/04/2022 10:22:52:415] Audio: Spatial
+[11/04/2022 10:22:52:415] Loading video from file: C:/windows_build/Videos/Scene2.mp4
+[11/04/2022 10:22:52:415] Got SAGAT times: 185s and 245s
+[11/04/2022 10:22:52:416] RightAnswerTask: Ready
+[11/04/2022 10:22:54:265] Escape pressed during experiment
+[11/04/2022 10:22:54:266] Log creation for experiment proper...

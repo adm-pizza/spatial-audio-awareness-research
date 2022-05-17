@@ -1,0 +1,45 @@
+[38;5;246m# A tibble: 2 × 5[39m
+  audio   count median   std   IQR
+  [3m[38;5;246m<chr>[39m[23m   [3m[38;5;246m<int>[39m[23m  [3m[38;5;246m<dbl>[39m[23m [3m[38;5;246m<dbl>[39m[23m [3m[38;5;246m<dbl>[39m[23m
+[38;5;250m1[39m Mono       28      8  1.61  2   
+[38;5;250m2[39m Spatial    28      8  1.31  1.25
+
+	Shapiro-Wilk normality test
+
+data:  data$sagat_score
+W = 0.92625, p-value = 0.002101
+
+
+	Wilcoxon rank sum test with continuity correction
+
+data:  sagat_score by audio
+W = 338.5, p-value = 0.3729
+alternative hypothesis: true location shift is not equal to 0
+
+
+	F test to compare two variances
+
+data:  sagat_score by audio
+F = 1.4935, num df = 27, denom df = 27, p-value = 0.3034
+alternative hypothesis: true ratio of variances is not equal to 1
+95 percent confidence interval:
+ 0.6911314 3.2273629
+sample estimates:
+ratio of variances 
+          1.493497 
+
+[1] "Correlation matrix:"
+                       sagat_score performance_score average_time_to_answer
+sagat_score                   1.00              0.28                  -0.21
+performance_score             0.28              1.00                  -0.49
+average_time_to_answer       -0.21             -0.49                   1.00
+time_in_motion                0.23              0.10                   0.02
+angle_mean                    0.11              0.26                  -0.13
+angle_variance               -0.02             -0.12                   0.15
+                       time_in_motion angle_mean angle_variance
+sagat_score                      0.23       0.11          -0.02
+performance_score                0.10       0.26          -0.12
+average_time_to_answer           0.02      -0.13           0.15
+time_in_motion                   1.00      -0.05           0.19
+angle_mean                      -0.05       1.00          -0.20
+angle_variance                   0.19      -0.20           1.00

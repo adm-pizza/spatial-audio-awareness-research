@@ -1,0 +1,797 @@
+[12/05/2022 14:13:27:835] Participant ID: 57
+[12/05/2022 14:13:27:836] Session: Actual
+[12/05/2022 14:13:27:836] Scene: Scene 2
+[12/05/2022 14:13:27:836] Audio: Spatial
+[12/05/2022 14:13:27:836] Loading video from file: C:/Users/Administrator/Downloads/build_vulkan/build_vulkan/Videos/Scene2.mp4
+[12/05/2022 14:13:27:836] Got SAGAT times: 145s and 205s
+[12/05/2022 14:13:27:836] RightAnswerTask: Ready
+[12/05/2022 14:13:40:43] right pressed
+[12/05/2022 14:13:40:111] Camera angle: 5.349238
+[12/05/2022 14:13:40:195] Camera angle: 11.24607
+[12/05/2022 14:13:40:268] Camera angle: 16.36452
+[12/05/2022 14:13:40:342] Camera angle: 21.48699
+[12/05/2022 14:13:40:424] Camera angle: 27.28489
+[12/05/2022 14:13:40:497] Camera angle: 32.41422
+[12/05/2022 14:13:40:570] Camera angle: 37.51744
+[12/05/2022 14:13:40:644] Camera angle: 42.6636
+[12/05/2022 14:13:40:727] Camera angle: 48.43308
+[12/05/2022 14:13:40:734] right released
+[12/05/2022 14:13:40:938] right pressed
+[12/05/2022 14:13:41:4] Camera angle: 53.58708
+[12/05/2022 14:13:41:71] right released
+[12/05/2022 14:13:41:234] right pressed
+[12/05/2022 14:13:41:234] Camera angle: 58.89443
+[12/05/2022 14:13:41:306] Camera angle: 63.98141
+[12/05/2022 14:13:41:380] right released
+[12/05/2022 14:13:41:519] right pressed
+[12/05/2022 14:13:41:519] Camera angle: 69.20567
+[12/05/2022 14:13:41:593] Camera angle: 74.33035
+[12/05/2022 14:13:41:665] Camera angle: 79.40331
+[12/05/2022 14:13:41:690] right released
+[12/05/2022 14:13:41:797] right pressed
+[12/05/2022 14:13:41:846] Camera angle: 84.617
+[12/05/2022 14:13:41:918] Camera angle: 89.67325
+[12/05/2022 14:13:41:999] right released
+[12/05/2022 14:13:42:103] right pressed
+[12/05/2022 14:13:42:120] Camera angle: 95.77336
+[12/05/2022 14:13:42:194] Camera angle: 100.9088
+[12/05/2022 14:13:42:234] right released
+[12/05/2022 14:13:42:356] right pressed
+[12/05/2022 14:13:42:397] Camera angle: 105.9522
+[12/05/2022 14:13:42:468] Camera angle: 111.0119
+[12/05/2022 14:13:42:477] right released
+[12/05/2022 14:13:42:599] right pressed
+[12/05/2022 14:13:42:656] Camera angle: 116.2275
+[12/05/2022 14:13:42:697] right released
+[12/05/2022 14:13:42:825] right pressed
+[12/05/2022 14:13:42:858] Camera angle: 121.3513
+[12/05/2022 14:13:42:929] right released
+[12/05/2022 14:13:43:15] right pressed
+[12/05/2022 14:13:43:30] Camera angle: 126.6856
+[12/05/2022 14:13:43:102] Camera angle: 131.7195
+[12/05/2022 14:13:43:133] right released
+[12/05/2022 14:13:43:219] right pressed
+[12/05/2022 14:13:43:267] Camera angle: 137.1522
+[12/05/2022 14:13:43:346] Camera angle: 142.7325
+[12/05/2022 14:13:43:376] right released
+[12/05/2022 14:13:43:479] right pressed
+[12/05/2022 14:13:43:525] Camera angle: 148.0366
+[12/05/2022 14:13:43:596] right released
+[12/05/2022 14:13:43:699] right pressed
+[12/05/2022 14:13:43:707] Camera angle: 153.4827
+[12/05/2022 14:13:43:779] Camera angle: 158.4975
+[12/05/2022 14:13:43:802] right released
+[12/05/2022 14:13:43:913] right pressed
+[12/05/2022 14:13:43:960] Camera angle: 164.0053
+[12/05/2022 14:13:44:37] Camera angle: 169.4454
+[12/05/2022 14:13:44:127] Camera angle: 175.6543
+[12/05/2022 14:13:44:202] Camera angle: 180.9612
+[12/05/2022 14:13:44:279] Camera angle: 186.4033
+[12/05/2022 14:13:44:356] Camera angle: 191.7833
+[12/05/2022 14:13:44:432] Camera angle: 197.1132
+[12/05/2022 14:13:44:506] Camera angle: 202.2597
+[12/05/2022 14:13:44:579] right released
+[12/05/2022 14:13:44:898] right pressed
+[12/05/2022 14:13:44:898] Camera angle: 207.2626
+[12/05/2022 14:13:44:971] Camera angle: 212.3594
+[12/05/2022 14:13:45:45] Camera angle: 217.5388
+[12/05/2022 14:13:45:129] Camera angle: 223.3759
+[12/05/2022 14:13:45:203] Camera angle: 228.552
+[12/05/2022 14:13:45:276] Camera angle: 233.7055
+[12/05/2022 14:13:45:360] Camera angle: 239.546
+[12/05/2022 14:13:45:434] Camera angle: 244.7242
+[12/05/2022 14:13:45:508] Camera angle: 249.9207
+[12/05/2022 14:13:45:582] Camera angle: 255.0494
+[12/05/2022 14:13:45:608] right released
+[12/05/2022 14:13:45:962] right pressed
+[12/05/2022 14:13:46:4] Camera angle: 260.4302
+[12/05/2022 14:13:46:78] Camera angle: 265.6476
+[12/05/2022 14:13:46:163] Camera angle: 271.5435
+[12/05/2022 14:13:46:237] Camera angle: 276.7337
+[12/05/2022 14:13:46:310] Camera angle: 281.8483
+[12/05/2022 14:13:46:383] Camera angle: 287.0198
+[12/05/2022 14:13:46:467] Camera angle: 292.8868
+[12/05/2022 14:13:46:541] right released
+[12/05/2022 14:13:46:797] right pressed
+[12/05/2022 14:13:46:797] Camera angle: 298.7139
+[12/05/2022 14:13:46:870] Camera angle: 303.832
+[12/05/2022 14:13:46:952] Camera angle: 309.5177
+[12/05/2022 14:13:47:33] Camera angle: 315.1989
+[12/05/2022 14:13:47:108] Camera angle: 320.4043
+[12/05/2022 14:13:47:179] Camera angle: 325.4639
+[12/05/2022 14:13:47:253] Camera angle: 330.5918
+[12/05/2022 14:13:47:328] Camera angle: 335.813
+[12/05/2022 14:13:47:408] Camera angle: 341.4205
+[12/05/2022 14:13:47:415] right released
+[12/05/2022 14:13:47:756] right pressed
+[12/05/2022 14:13:47:821] Camera angle: 346.5591
+[12/05/2022 14:13:47:895] Camera angle: 351.7035
+[12/05/2022 14:13:47:952] right released
+[12/05/2022 14:13:48:129] right pressed
+[12/05/2022 14:13:48:155] Camera angle: 356.821
+[12/05/2022 14:13:48:226] Camera angle: 1.872252
+[12/05/2022 14:13:48:304] Camera angle: 7.281425
+[12/05/2022 14:13:48:311] right released
+[12/05/2022 14:13:48:488] right pressed
+[12/05/2022 14:13:48:552] Camera angle: 12.35032
+[12/05/2022 14:13:48:627] Camera angle: 17.61064
+[12/05/2022 14:13:48:703] Camera angle: 22.91334
+[12/05/2022 14:13:48:779] Camera angle: 28.2346
+[12/05/2022 14:13:48:855] Camera angle: 33.55642
+[12/05/2022 14:13:48:930] Camera angle: 38.84772
+[12/05/2022 14:13:49:8] Camera angle: 44.22993
+[12/05/2022 14:13:49:37] right released
+[12/05/2022 14:13:49:279] right pressed
+[12/05/2022 14:13:49:326] Camera angle: 49.50472
+[12/05/2022 14:13:49:402] Camera angle: 54.77653
+[12/05/2022 14:13:49:431] right released
+[12/05/2022 14:13:49:606] right pressed
+[12/05/2022 14:13:49:650] Camera angle: 60.07901
+[12/05/2022 14:13:49:727] Camera angle: 65.40062
+[12/05/2022 14:13:49:757] right released
+[12/05/2022 14:13:49:847] right pressed
+[12/05/2022 14:13:49:893] Camera angle: 70.72282
+[12/05/2022 14:13:49:966] Camera angle: 75.75998
+[12/05/2022 14:13:50:39] Camera angle: 80.91592
+[12/05/2022 14:13:50:112] Camera angle: 86.04034
+[12/05/2022 14:13:50:187] Camera angle: 91.25246
+[12/05/2022 14:13:50:243] right released
+[12/05/2022 14:13:50:385] right pressed
+[12/05/2022 14:13:50:402] Camera angle: 96.43657
+[12/05/2022 14:13:50:477] Camera angle: 101.6833
+[12/05/2022 14:13:50:533] right released
+[12/05/2022 14:13:50:665] right pressed
+[12/05/2022 14:13:50:681] Camera angle: 106.775
+[12/05/2022 14:13:50:755] Camera angle: 111.912
+[12/05/2022 14:13:50:788] right released
+[12/05/2022 14:13:50:885] right pressed
+[12/05/2022 14:13:50:935] Camera angle: 117.6531
+[12/05/2022 14:13:51:10] Camera angle: 122.8434
+[12/05/2022 14:13:51:17] right released
+[12/05/2022 14:13:51:115] right pressed
+[12/05/2022 14:13:51:179] Camera angle: 127.9174
+[12/05/2022 14:13:51:238] right released
+[12/05/2022 14:13:51:336] right pressed
+[12/05/2022 14:13:51:352] Camera angle: 133.0919
+[12/05/2022 14:13:51:434] Camera angle: 138.8758
+[12/05/2022 14:13:51:450] right released
+[12/05/2022 14:13:51:500] right pressed
+[12/05/2022 14:13:51:548] Camera angle: 144.0252
+[12/05/2022 14:13:51:621] Camera angle: 149.1483
+[12/05/2022 14:13:51:638] right released
+[12/05/2022 14:13:51:769] right pressed
+[12/05/2022 14:13:51:834] Camera angle: 154.9031
+[12/05/2022 14:13:51:900] right released
+[12/05/2022 14:13:52:8] right pressed
+[12/05/2022 14:13:52:14] Camera angle: 160.0952
+[12/05/2022 14:13:52:87] Camera angle: 165.1788
+[12/05/2022 14:13:52:137] right released
+[12/05/2022 14:13:52:235] right pressed
+[12/05/2022 14:13:52:268] Camera angle: 170.9368
+[12/05/2022 14:13:52:342] Camera angle: 176.1412
+[12/05/2022 14:13:52:367] right released
+[12/05/2022 14:13:52:473] right pressed
+[12/05/2022 14:13:52:521] Camera angle: 181.2186
+[12/05/2022 14:13:52:578] right released
+[12/05/2022 14:13:52:670] right pressed
+[12/05/2022 14:13:52:677] Camera angle: 186.4193
+[12/05/2022 14:13:52:750] Camera angle: 191.5679
+[12/05/2022 14:13:52:808] right released
+[12/05/2022 14:13:52:908] right pressed
+[12/05/2022 14:13:52:924] Camera angle: 196.7699
+[12/05/2022 14:13:53:7] Camera angle: 202.5486
+[12/05/2022 14:13:53:40] right released
+[12/05/2022 14:13:53:144] right pressed
+[12/05/2022 14:13:53:202] Camera angle: 208.2133
+[12/05/2022 14:13:53:275] Camera angle: 213.3474
+[12/05/2022 14:13:53:349] Camera angle: 218.5222
+[12/05/2022 14:13:53:424] Camera angle: 223.7293
+[12/05/2022 14:13:53:508] Camera angle: 229.5956
+[12/05/2022 14:13:53:580] Camera angle: 234.6434
+[12/05/2022 14:13:53:654] Camera angle: 239.8137
+[12/05/2022 14:13:53:670] right released
+[12/05/2022 14:13:53:942] right pressed
+[12/05/2022 14:13:54:8] Camera angle: 245.7028
+[12/05/2022 14:13:54:80] Camera angle: 250.7846
+[12/05/2022 14:13:54:153] Camera angle: 255.9217
+[12/05/2022 14:13:54:236] Camera angle: 261.7077
+[12/05/2022 14:13:54:310] Camera angle: 266.8276
+[12/05/2022 14:13:54:384] Camera angle: 272.0025
+[12/05/2022 14:13:54:457] Camera angle: 277.2138
+[12/05/2022 14:13:54:541] Camera angle: 283.0516
+[12/05/2022 14:13:54:616] Camera angle: 288.2532
+[12/05/2022 14:13:54:681] right released
+[12/05/2022 14:13:54:954] right pressed
+[12/05/2022 14:13:54:972] Camera angle: 294.2006
+[12/05/2022 14:13:55:49] Camera angle: 299.6069
+[12/05/2022 14:13:55:125] Camera angle: 304.918
+[12/05/2022 14:13:55:207] Camera angle: 310.7605
+[12/05/2022 14:13:55:282] Camera angle: 315.9631
+[12/05/2022 14:13:55:357] Camera angle: 321.2205
+[12/05/2022 14:13:55:441] Camera angle: 327.0508
+[12/05/2022 14:13:55:491] right released
+[12/05/2022 14:13:55:711] right pressed
+[12/05/2022 14:13:55:726] Camera angle: 332.1938
+[12/05/2022 14:13:55:810] Camera angle: 338.0852
+[12/05/2022 14:13:55:875] right released
+[12/05/2022 14:13:56:523] right pressed
+[12/05/2022 14:13:56:557] Camera angle: 344.2979
+[12/05/2022 14:13:56:630] Camera angle: 349.3994
+[12/05/2022 14:13:56:696] right released
+[12/05/2022 14:14:38:647] right pressed
+[12/05/2022 14:14:38:654] Camera angle: 354.5678
+[12/05/2022 14:14:38:728] Camera angle: 359.7289
+[12/05/2022 14:14:38:804] Camera angle: 4.987251
+[12/05/2022 14:14:38:821] right released
+[12/05/2022 14:14:39:0] right pressed
+[12/05/2022 14:14:39:72] Camera angle: 10.61086
+[12/05/2022 14:14:39:113] right released
+[12/05/2022 14:14:39:230] right pressed
+[12/05/2022 14:14:39:263] Camera angle: 15.75219
+[12/05/2022 14:14:39:314] right released
+[12/05/2022 14:14:39:431] right pressed
+[12/05/2022 14:14:39:446] Camera angle: 20.88881
+[12/05/2022 14:14:39:522] Camera angle: 26.16049
+[12/05/2022 14:14:39:561] right released
+[12/05/2022 14:14:39:707] right pressed
+[12/05/2022 14:14:39:739] Camera angle: 31.16986
+[12/05/2022 14:14:39:813] Camera angle: 36.3279
+[12/05/2022 14:14:39:845] right released
+[12/05/2022 14:14:39:944] right pressed
+[12/05/2022 14:14:39:985] Camera angle: 42.06504
+[12/05/2022 14:14:40:58] Camera angle: 47.19412
+[12/05/2022 14:14:40:90] right released
+[12/05/2022 14:14:40:194] right pressed
+[12/05/2022 14:14:40:258] Camera angle: 53.17016
+[12/05/2022 14:14:40:337] Camera angle: 58.74508
+[12/05/2022 14:14:40:352] right released
+[12/05/2022 14:14:40:486] right pressed
+[12/05/2022 14:14:40:538] Camera angle: 64.15762
+[12/05/2022 14:14:40:618] Camera angle: 69.69898
+[12/05/2022 14:14:40:643] right released
+[12/05/2022 14:14:40:800] right pressed
+[12/05/2022 14:14:40:846] Camera angle: 74.70492
+[12/05/2022 14:14:40:923] Camera angle: 80.18369
+[12/05/2022 14:14:40:942] right released
+[12/05/2022 14:14:41:43] right pressed
+[12/05/2022 14:14:41:114] Camera angle: 85.62726
+[12/05/2022 14:14:41:186] Camera angle: 90.64989
+[12/05/2022 14:14:41:263] Camera angle: 96.08498
+[12/05/2022 14:14:41:339] Camera angle: 101.391
+[12/05/2022 14:14:41:416] Camera angle: 106.7844
+[12/05/2022 14:14:41:488] Camera angle: 111.8542
+[12/05/2022 14:14:41:562] Camera angle: 117.0209
+[12/05/2022 14:14:41:635] Camera angle: 122.0946
+[12/05/2022 14:14:41:710] Camera angle: 127.3577
+[12/05/2022 14:14:41:787] Camera angle: 132.7386
+[12/05/2022 14:14:41:793] right released
+[12/05/2022 14:14:42:127] right pressed
+[12/05/2022 14:14:42:196] Camera angle: 138.0503
+[12/05/2022 14:14:42:270] Camera angle: 143.3045
+[12/05/2022 14:14:42:347] Camera angle: 148.6451
+[12/05/2022 14:14:42:423] Camera angle: 153.949
+[12/05/2022 14:14:42:499] Camera angle: 159.3261
+[12/05/2022 14:14:42:575] Camera angle: 164.6442
+[12/05/2022 14:14:42:653] Camera angle: 170.0539
+[12/05/2022 14:14:42:674] right released
+[12/05/2022 14:14:43:36] right pressed
+[12/05/2022 14:14:43:86] Camera angle: 175.117
+[12/05/2022 14:14:43:166] Camera angle: 180.7085
+[12/05/2022 14:14:43:239] Camera angle: 185.8173
+[12/05/2022 14:14:43:313] Camera angle: 191.0351
+[12/05/2022 14:14:43:392] Camera angle: 196.5
+[12/05/2022 14:14:43:466] Camera angle: 201.7219
+[12/05/2022 14:14:43:539] Camera angle: 206.8447
+[12/05/2022 14:14:43:623] Camera angle: 212.7486
+[12/05/2022 14:14:43:698] Camera angle: 217.955
+[12/05/2022 14:14:43:771] Camera angle: 223.0563
+[12/05/2022 14:14:43:804] right released
+[12/05/2022 14:14:45:503] right pressed
+[12/05/2022 14:14:45:543] Camera angle: 228.2137
+[12/05/2022 14:14:45:626] Camera angle: 233.9943
+[12/05/2022 14:14:45:702] Camera angle: 239.248
+[12/05/2022 14:14:45:773] Camera angle: 244.3099
+[12/05/2022 14:14:45:857] Camera angle: 250.1588
+[12/05/2022 14:14:45:931] Camera angle: 255.3779
+[12/05/2022 14:14:46:5] Camera angle: 260.501
+[12/05/2022 14:14:46:89] Camera angle: 266.3932
+[12/05/2022 14:14:46:164] Camera angle: 271.6253
+[12/05/2022 14:14:46:221] right released
+[12/05/2022 14:14:47:947] right pressed
+[12/05/2022 14:14:47:965] Camera angle: 276.892
+[12/05/2022 14:14:48:36] Camera angle: 281.967
+[12/05/2022 14:14:48:111] right released
+[12/05/2022 14:14:48:239] right pressed
+[12/05/2022 14:14:48:239] Camera angle: 287.1031
+[12/05/2022 14:14:48:327] Camera angle: 293.2719
+[12/05/2022 14:14:48:359] right released
+[12/05/2022 14:14:48:457] right pressed
+[12/05/2022 14:14:48:500] Camera angle: 298.4691
+[12/05/2022 14:14:48:571] Camera angle: 303.4778
+[12/05/2022 14:14:48:646] Camera angle: 308.6825
+[12/05/2022 14:14:48:717] Camera angle: 313.7165
+[12/05/2022 14:14:48:792] Camera angle: 318.959
+[12/05/2022 14:14:48:867] Camera angle: 324.1377
+[12/05/2022 14:14:48:938] Camera angle: 329.2082
+[12/05/2022 14:14:49:5] right released
+[12/05/2022 14:14:49:474] right pressed
+[12/05/2022 14:14:49:483] Camera angle: 334.3629
+[12/05/2022 14:14:49:555] Camera angle: 339.4022
+[12/05/2022 14:14:49:628] Camera angle: 344.5341
+[12/05/2022 14:14:49:668] right released
+[12/05/2022 14:15:06:875] Quiz question: <What country was previously called Formosa>, Target: <Amy>, Distractor: <Paul>, Target_Answer: <Taiwan>, Distractor_Answer: <Indonesia>, Target_correct: <True>
+[12/05/2022 14:15:06:876] RightAnswerTask: Showing onscreen question 1
+[12/05/2022 14:15:12:132] RightAnswerTask: Correct answer 1 logged (Target correct, D pressed)
+[12/05/2022 14:15:26:899] Quiz question: <How many chukkers are there in a polo match?>, Target: <Emma>, Distractor: <Michael>, Target_Answer: <4>, Distractor_Answer: <6>, Target_correct: <False>
+[12/05/2022 14:15:26:899] RightAnswerTask: Showing onscreen question 2
+[12/05/2022 14:15:30:543] RightAnswerTask: Correct answer 2 logged (Distractor correct, D pressed)
+[12/05/2022 14:15:48:889] Quiz question: <Dendrophobia is fear of what>, Target: <Carol>, Distractor: <Michael>, Target_Answer: <Trees>, Distractor_Answer: <Teeth>, Target_correct: <True>
+[12/05/2022 14:15:48:889] RightAnswerTask: Showing onscreen question 3
+[12/05/2022 14:15:53:697] RightAnswerTask: Incorrect answer 3 logged (Target correct, A pressed)
+[12/05/2022 14:15:53:865] Starting SAGAT 1
+[12/05/2022 14:15:53:865] SAGAT question loaded: "What is the colour of the quiz master's shirt?" Answers: Black ; [Green] ; White ; Blue ; Brown ; Yellow ; )
+[12/05/2022 14:15:59:259] Toggle pressed: Green
+[12/05/2022 14:16:02:817] SAGAT answer given: "Green" (correct; "Green")
+[12/05/2022 14:16:02:818] SAGAT question loaded: "What was the most recent quiz question?" Answers: [Dendrophobia is fear of what] ; How long is the longest river in the UK? ; How many chukkers are there in a polo match? ; What is the tallest building in Europe? ; What continent covers four hemispheres? ; What pigment is mercurial sulfate? ; )
+[12/05/2022 14:16:06:938] Toggle pressed: Dendrophobia is fear of what
+[12/05/2022 14:16:09:755] SAGAT answer given: "Dendrophobia is fear of what" (correct; "Dendrophobia is fear of what")
+[12/05/2022 14:16:09:756] SAGAT question loaded: "Who is sitting left of the quiz master (your left)?" Answers: Michael ; [Paul] ; Emma ; Carol ; Megan ; Amy ; )
+[12/05/2022 14:16:15:617] Toggle pressed: Paul
+[12/05/2022 14:16:18:818] SAGAT answer given: "Paul" (correct; "Paul")
+[12/05/2022 14:16:18:819] SAGAT question loaded: "What kind of social event is taking place here?" Answers: Exam ; Focus Group ; Presentation ; Workshop ; Debate ; [Quiz] ; )
+[12/05/2022 14:16:26:129] Toggle pressed: Quiz
+[12/05/2022 14:16:28:73] Toggle pressed: Quiz
+[12/05/2022 14:16:29:744] SAGAT answer given: "Quiz" (correct; "Quiz")
+[12/05/2022 14:16:29:744] SAGAT question loaded: "Who was asked to answer a question most recently?" Answers: [Carol] ; Michael ; Paul ; Amy ; Emma ; Megan ; )
+[12/05/2022 14:16:36:46] Toggle pressed: Emma
+[12/05/2022 14:16:39:280] SAGAT answer given: "Emma" (incorrect; "Carol")
+[12/05/2022 14:16:39:281] SAGAT Complete
+[12/05/2022 14:16:55:297] Quiz question: <What was the first movie to be rated PG-13>, Target: <Michael>, Distractor: <Carol>, Target_Answer: <Gone with the Wind>, Distractor_Answer: <Red Dawn>, Target_correct: <False>
+[12/05/2022 14:16:55:298] RightAnswerTask: Showing onscreen question 4
+[12/05/2022 14:16:57:844] RightAnswerTask: Correct answer 4 logged (Distractor correct, D pressed)
+[12/05/2022 14:17:15:306] Quiz question: <What is the surface area of the Earth?>, Target: <Paul>, Distractor: <Emma>, Target_Answer: <510 million km>, Distractor_Answer: <197 million km>, Target_correct: <True>
+[12/05/2022 14:17:15:306] RightAnswerTask: Showing onscreen question 5
+[12/05/2022 14:17:19:224] RightAnswerTask: Correct answer 5 logged (Target correct, A pressed)
+[12/05/2022 14:17:34:319] Quiz question: <When was the first digital computer invented>, Target: <Amy>, Distractor: <Michael>, Target_Answer: <1960>, Distractor_Answer: <1946>, Target_correct: <False>
+[12/05/2022 14:17:34:319] RightAnswerTask: Showing onscreen question 6
+[12/05/2022 14:17:36:898] RightAnswerTask: Correct answer 6 logged (Distractor correct, D pressed)
+[12/05/2022 14:17:39:284] Starting SAGAT 2
+[12/05/2022 14:17:39:285] SAGAT question loaded: "Identify one person who was in your field of view just before the simulation paused." Answers: Carol ; Michael ; Paul ; Megan ; Emma ; Amy ; )
+[12/05/2022 14:17:45:859] Toggle pressed: Megan
+[12/05/2022 14:17:47:636] SAGAT answer given: "Megan" (correct; "Megan|Michael|Paul")
+[12/05/2022 14:17:47:636] SAGAT question loaded: "Who is sitting two seats to the right of the quiz master (your right)?" Answers: [Emma] ; Amy ; Megan ; Michael ; Carol ; Paul ; )
+[12/05/2022 14:17:59:642] Toggle pressed: Emma
+[12/05/2022 14:18:02:141] SAGAT answer given: "Emma" (correct; "Emma")
+[12/05/2022 14:18:02:142] SAGAT question loaded: "What was the most recent quiz question?" Answers: How many chukkers are there in a polo match? ; Dendrophobia is fear of what ; What is the surface area of the Earth? ; [When was the first digital computer invented] ; What continent covers four hemispheres? ; What was the first movie to be rated PG-13 ; )
+[12/05/2022 14:18:09:904] Toggle pressed: When was the first digital computer invented
+[12/05/2022 14:18:12:959] SAGAT answer given: "When was the first digital computer invented" (correct; "When was the first digital computer invented")
+[12/05/2022 14:18:12:959] SAGAT question loaded: "Who last answered incorrectly?" Answers: Carol ; Michael ; Megan ; Paul ; Emma ; [Amy] ; )
+[12/05/2022 14:18:24:698] Toggle pressed: I don't know
+[12/05/2022 14:18:27:926] SAGAT answer given: "I don't know" (incorrect; "Amy")
+[12/05/2022 14:18:27:926] SAGAT question loaded: "Who is the quiz master?" Answers: Carol ; [Megan] ; Amy ; Michael ; Emma ; Paul ; )
+[12/05/2022 14:18:30:800] Toggle pressed: Megan
+[12/05/2022 14:18:33:449] SAGAT answer given: "Megan" (correct; "Megan")
+[12/05/2022 14:18:33:449] SAGAT Complete
+[12/05/2022 14:18:37:437] Video time: 209
+[12/05/2022 14:18:42:453] Video time: 214
+[12/05/2022 14:18:47:451] Video time: 219
+[12/05/2022 14:18:47:784] left pressed
+[12/05/2022 14:18:47:886] Camera angle: 338.4665
+[12/05/2022 14:18:47:953] left released
+[12/05/2022 14:18:48:92] left pressed
+[12/05/2022 14:18:48:117] Camera angle: 332.7035
+[12/05/2022 14:18:48:190] Camera angle: 327.5483
+[12/05/2022 14:18:48:230] left released
+[12/05/2022 14:18:48:322] left pressed
+[12/05/2022 14:18:48:355] Camera angle: 322.4175
+[12/05/2022 14:18:48:430] Camera angle: 317.1793
+[12/05/2022 14:18:48:503] Camera angle: 312.0258
+[12/05/2022 14:18:48:569] left released
+[12/05/2022 14:18:49:464] Quiz question: <What species of land animal has the largest eyes>, Target: <Paul>, Distractor: <Emma>, Target_Answer: <Elephant>, Distractor_Answer: <Ostrich>, Target_correct: <False>
+[12/05/2022 14:18:49:464] RightAnswerTask: Showing onscreen question 7
+[12/05/2022 14:18:51:585] RightAnswerTask: Correct answer 7 logged (Distractor correct, D pressed)
+[12/05/2022 14:18:52:454] Video time: 224
+[12/05/2022 14:18:54:838] left pressed
+[12/05/2022 14:18:54:856] Camera angle: 306.1556
+[12/05/2022 14:18:54:928] Camera angle: 301.1237
+[12/05/2022 14:18:55:2] Camera angle: 296.0019
+[12/05/2022 14:18:55:74] Camera angle: 290.8889
+[12/05/2022 14:18:55:157] Camera angle: 285.1034
+[12/05/2022 14:18:55:230] left released
+[12/05/2022 14:18:55:889] left pressed
+[12/05/2022 14:18:55:889] Camera angle: 279.2697
+[12/05/2022 14:18:55:964] Camera angle: 274.0827
+[12/05/2022 14:18:56:5] left released
+[12/05/2022 14:18:56:137] left pressed
+[12/05/2022 14:18:56:170] Camera angle: 268.8583
+[12/05/2022 14:18:56:221] left released
+[12/05/2022 14:18:56:320] left pressed
+[12/05/2022 14:18:56:341] Camera angle: 263.7872
+[12/05/2022 14:18:56:426] left released
+[12/05/2022 14:18:56:524] left pressed
+[12/05/2022 14:18:56:524] Camera angle: 257.9264
+[12/05/2022 14:18:56:598] Camera angle: 252.743
+[12/05/2022 14:18:56:673] Camera angle: 247.5239
+[12/05/2022 14:18:56:755] Camera angle: 241.7482
+[12/05/2022 14:18:56:830] Camera angle: 236.4842
+[12/05/2022 14:18:56:904] Camera angle: 231.2904
+[12/05/2022 14:18:56:988] Camera angle: 225.4603
+[12/05/2022 14:18:57:61] Camera angle: 220.3194
+[12/05/2022 14:18:57:135] Camera angle: 215.1523
+[12/05/2022 14:18:57:208] Camera angle: 210.0423
+[12/05/2022 14:18:57:292] Camera angle: 204.1282
+[12/05/2022 14:18:57:367] Camera angle: 198.938
+[12/05/2022 14:18:57:439] Camera angle: 193.8408
+[12/05/2022 14:18:57:457] Video time: 229
+[12/05/2022 14:18:57:458] left released
+[12/05/2022 14:18:57:700] left pressed
+[12/05/2022 14:18:57:769] Camera angle: 188.3879
+[12/05/2022 14:18:57:855] Camera angle: 182.405
+[12/05/2022 14:18:57:929] Camera angle: 177.2147
+[12/05/2022 14:18:58:3] Camera angle: 171.9734
+[12/05/2022 14:18:58:76] Camera angle: 166.8776
+[12/05/2022 14:18:58:160] Camera angle: 161.0521
+[12/05/2022 14:18:58:235] Camera angle: 155.8169
+[12/05/2022 14:18:58:308] Camera angle: 150.711
+[12/05/2022 14:18:58:392] Camera angle: 144.7679
+[12/05/2022 14:18:58:467] Camera angle: 139.5402
+[12/05/2022 14:18:58:500] left released
+[12/05/2022 14:18:58:763] left pressed
+[12/05/2022 14:18:58:803] Camera angle: 134.4266
+[12/05/2022 14:18:58:878] Camera angle: 129.2807
+[12/05/2022 14:18:58:960] Camera angle: 123.5005
+[12/05/2022 14:18:59:41] Camera angle: 117.8165
+[12/05/2022 14:18:59:114] Camera angle: 112.6616
+[12/05/2022 14:18:59:187] Camera angle: 107.5947
+[12/05/2022 14:18:59:260] Camera angle: 102.4525
+[12/05/2022 14:18:59:342] Camera angle: 96.75036
+[12/05/2022 14:18:59:423] Camera angle: 91.09631
+[12/05/2022 14:18:59:495] Camera angle: 85.97869
+[12/05/2022 14:18:59:569] Camera angle: 80.79576
+[12/05/2022 14:18:59:643] Camera angle: 75.68196
+[12/05/2022 14:18:59:716] Camera angle: 70.58316
+[12/05/2022 14:18:59:796] Camera angle: 64.95845
+[12/05/2022 14:18:59:868] Camera angle: 59.93392
+[12/05/2022 14:18:59:941] Camera angle: 54.84344
+[12/05/2022 14:19:00:14] Camera angle: 49.7285
+[12/05/2022 14:19:00:85] Camera angle: 44.70065
+[12/05/2022 14:19:00:92] left released
+[12/05/2022 14:19:00:370] left pressed
+[12/05/2022 14:19:00:439] Camera angle: 38.54677
+[12/05/2022 14:19:00:518] left released
+[12/05/2022 14:19:00:619] left pressed
+[12/05/2022 14:19:00:626] Camera angle: 33.19419
+[12/05/2022 14:19:00:704] Camera angle: 27.74113
+[12/05/2022 14:19:00:745] left released
+[12/05/2022 14:19:00:846] left pressed
+[12/05/2022 14:19:00:879] Camera angle: 22.61019
+[12/05/2022 14:19:00:959] Camera angle: 17.03977
+[12/05/2022 14:19:00:980] left released
+[12/05/2022 14:19:01:856] right pressed
+[12/05/2022 14:19:01:940] Camera angle: 22.35806
+[12/05/2022 14:19:02:17] Camera angle: 27.72772
+[12/05/2022 14:19:02:92] Camera angle: 32.97902
+[12/05/2022 14:19:02:167] Camera angle: 38.31879
+[12/05/2022 14:19:02:243] Camera angle: 43.58188
+[12/05/2022 14:19:02:318] Camera angle: 48.89121
+[12/05/2022 14:19:02:394] Camera angle: 54.179
+[12/05/2022 14:19:02:448] Video time: 234
+[12/05/2022 14:19:02:470] Camera angle: 59.44861
+[12/05/2022 14:19:02:545] Camera angle: 64.80077
+[12/05/2022 14:19:02:621] Camera angle: 70.05984
+[12/05/2022 14:19:02:701] Camera angle: 75.64769
+[12/05/2022 14:19:02:772] Camera angle: 80.66668
+[12/05/2022 14:19:02:846] Camera angle: 85.82383
+[12/05/2022 14:19:02:918] Camera angle: 90.91087
+[12/05/2022 14:19:02:992] Camera angle: 96.08117
+[12/05/2022 14:19:03:66] Camera angle: 101.2058
+[12/05/2022 14:19:03:143] Camera angle: 106.6133
+[12/05/2022 14:19:03:169] right released
+[12/05/2022 14:19:05:534] right pressed
+[12/05/2022 14:19:05:583] Camera angle: 111.8412
+[12/05/2022 14:19:05:666] Camera angle: 117.7175
+[12/05/2022 14:19:05:739] Camera angle: 122.8406
+[12/05/2022 14:19:05:813] Camera angle: 127.9776
+[12/05/2022 14:19:05:894] Camera angle: 133.7086
+[12/05/2022 14:19:05:968] Camera angle: 138.8417
+[12/05/2022 14:19:06:42] Camera angle: 144.0644
+[12/05/2022 14:19:06:117] Camera angle: 149.2671
+[12/05/2022 14:19:06:201] Camera angle: 155.1005
+[12/05/2022 14:19:06:274] Camera angle: 160.2801
+[12/05/2022 14:19:06:349] Camera angle: 165.5237
+[12/05/2022 14:19:06:435] Camera angle: 171.4984
+[12/05/2022 14:19:06:507] Camera angle: 176.5621
+[12/05/2022 14:19:06:582] Camera angle: 181.8232
+[12/05/2022 14:19:06:663] Camera angle: 187.5128
+[12/05/2022 14:19:06:736] Camera angle: 192.6239
+[12/05/2022 14:19:06:810] Camera angle: 197.7828
+[12/05/2022 14:19:06:884] Camera angle: 202.9191
+[12/05/2022 14:19:06:967] Camera angle: 208.7803
+[12/05/2022 14:19:07:41] Camera angle: 213.9654
+[12/05/2022 14:19:07:50] right released
+[12/05/2022 14:19:07:452] Video time: 239
+[12/05/2022 14:19:07:453] Quiz question: <Who was the first performer at Woodstock>, Target: <Emma>, Distractor: <Paul>, Target_Answer: <Fleetwood Mac>, Distractor_Answer: <Richie Havens>, Target_correct: <False>
+[12/05/2022 14:19:07:453] RightAnswerTask: Showing onscreen question 8
+[12/05/2022 14:19:12:383] RightAnswerTask: Correct answer 8 logged (Distractor correct, A pressed)
+[12/05/2022 14:19:12:445] Video time: 244
+[12/05/2022 14:19:17:442] Video time: 249
+[12/05/2022 14:19:17:914] right pressed
+[12/05/2022 14:19:17:982] Camera angle: 220.0331
+[12/05/2022 14:19:18:60] Camera angle: 225.4653
+[12/05/2022 14:19:18:145] Camera angle: 231.4093
+[12/05/2022 14:19:18:217] Camera angle: 236.4954
+[12/05/2022 14:19:18:291] Camera angle: 241.6262
+[12/05/2022 14:19:18:363] Camera angle: 246.6979
+[12/05/2022 14:19:18:437] Camera angle: 251.868
+[12/05/2022 14:19:18:520] Camera angle: 257.6504
+[12/05/2022 14:19:18:595] Camera angle: 262.9035
+[12/05/2022 14:19:18:667] Camera angle: 267.963
+[12/05/2022 14:19:18:740] Camera angle: 273.1009
+[12/05/2022 14:19:18:821] Camera angle: 278.7469
+[12/05/2022 14:19:18:902] Camera angle: 284.4384
+[12/05/2022 14:19:18:984] Camera angle: 290.1317
+[12/05/2022 14:19:19:58] Camera angle: 295.2957
+[12/05/2022 14:19:19:130] Camera angle: 300.41
+[12/05/2022 14:19:19:204] Camera angle: 305.5383
+[12/05/2022 14:19:19:277] Camera angle: 310.7041
+[12/05/2022 14:19:19:351] Camera angle: 315.8193
+[12/05/2022 14:19:19:425] Camera angle: 320.972
+[12/05/2022 14:19:19:497] Camera angle: 326.0324
+[12/05/2022 14:19:19:570] Camera angle: 331.1795
+[12/05/2022 14:19:19:644] Camera angle: 336.3512
+[12/05/2022 14:19:19:718] Camera angle: 341.4877
+[12/05/2022 14:19:19:790] Camera angle: 346.5779
+[12/05/2022 14:19:19:870] Camera angle: 352.2131
+[12/05/2022 14:19:19:946] Camera angle: 357.5115
+[12/05/2022 14:19:20:18] Camera angle: 2.532619
+[12/05/2022 14:19:20:96] Camera angle: 7.971476
+[12/05/2022 14:19:20:175] Camera angle: 13.57845
+[12/05/2022 14:19:20:193] right released
+[12/05/2022 14:19:20:506] right pressed
+[12/05/2022 14:19:20:577] Camera angle: 19.13988
+[12/05/2022 14:19:20:655] Camera angle: 24.62954
+[12/05/2022 14:19:20:734] Camera angle: 30.125
+[12/05/2022 14:19:20:813] Camera angle: 35.62737
+[12/05/2022 14:19:20:891] Camera angle: 41.12555
+[12/05/2022 14:19:20:969] Camera angle: 46.57058
+[12/05/2022 14:19:21:47] Camera angle: 52.05231
+[12/05/2022 14:19:21:124] Camera angle: 57.41351
+[12/05/2022 14:19:21:200] Camera angle: 62.75702
+[12/05/2022 14:19:21:277] Camera angle: 68.18117
+[12/05/2022 14:19:21:350] Camera angle: 73.29489
+[12/05/2022 14:19:21:375] right released
+[12/05/2022 14:19:21:619] right pressed
+[12/05/2022 14:19:21:672] Camera angle: 78.67929
+[12/05/2022 14:19:21:747] Camera angle: 83.93649
+[12/05/2022 14:19:21:823] Camera angle: 89.2814
+[12/05/2022 14:19:21:911] Camera angle: 95.42546
+[12/05/2022 14:19:21:985] Camera angle: 100.5802
+[12/05/2022 14:19:22:60] Camera angle: 105.8069
+[12/05/2022 14:19:22:100] right released
+[12/05/2022 14:19:22:455] Video time: 254
+[12/05/2022 14:19:22:996] left pressed
+[12/05/2022 14:19:23:94] Camera angle: 100.6538
+[12/05/2022 14:19:23:168] Camera angle: 95.5075
+[12/05/2022 14:19:23:251] Camera angle: 89.64511
+[12/05/2022 14:19:23:325] Camera angle: 84.48274
+[12/05/2022 14:19:23:398] Camera angle: 79.35444
+[12/05/2022 14:19:23:470] Camera angle: 74.27758
+[12/05/2022 14:19:23:543] Camera angle: 69.22418
+[12/05/2022 14:19:23:561] left released
+[12/05/2022 14:19:24:194] left pressed
+[12/05/2022 14:19:24:250] Camera angle: 64.05842
+[12/05/2022 14:19:24:325] Camera angle: 58.82667
+[12/05/2022 14:19:24:364] left released
+[12/05/2022 14:19:26:92] left pressed
+[12/05/2022 14:19:26:128] Camera angle: 53.44046
+[12/05/2022 14:19:26:208] Camera angle: 47.92133
+[12/05/2022 14:19:26:285] Camera angle: 42.46267
+[12/05/2022 14:19:26:358] Camera angle: 37.39401
+[12/05/2022 14:19:26:431] Camera angle: 32.31242
+[12/05/2022 14:19:26:502] Camera angle: 27.28712
+[12/05/2022 14:19:26:574] Camera angle: 22.23764
+[12/05/2022 14:19:26:650] Camera angle: 16.96357
+[12/05/2022 14:19:26:725] Camera angle: 11.68177
+[12/05/2022 14:19:26:802] Camera angle: 6.302577
+[12/05/2022 14:19:26:880] Camera angle: 0.8274861
+[12/05/2022 14:19:26:952] Camera angle: 355.7465
+[12/05/2022 14:19:27:25] Camera angle: 350.6579
+[12/05/2022 14:19:27:99] Camera angle: 345.524
+[12/05/2022 14:19:27:174] Camera angle: 340.312
+[12/05/2022 14:19:27:256] Camera angle: 334.468
+[12/05/2022 14:19:27:328] Camera angle: 329.4362
+[12/05/2022 14:19:27:402] Camera angle: 324.2702
+[12/05/2022 14:19:27:452] Video time: 259
+[12/05/2022 14:19:27:485] Camera angle: 318.5137
+[12/05/2022 14:19:27:558] Camera angle: 313.3872
+[12/05/2022 14:19:27:632] Camera angle: 308.1824
+[12/05/2022 14:19:27:658] left released
+[12/05/2022 14:19:27:922] left pressed
+[12/05/2022 14:19:27:970] Camera angle: 303.0827
+[12/05/2022 14:19:28:53] Camera angle: 297.2909
+[12/05/2022 14:19:28:126] Camera angle: 292.1465
+[12/05/2022 14:19:28:199] Camera angle: 287.0348
+[12/05/2022 14:19:28:273] Camera angle: 281.8012
+[12/05/2022 14:19:28:358] Camera angle: 275.9577
+[12/05/2022 14:19:28:430] Camera angle: 270.8046
+[12/05/2022 14:19:28:457] Quiz question: <Where are the most Trappist breweries>, Target: <Michael>, Distractor: <Carol>, Target_Answer: <Denmark>, Distractor_Answer: <Belgium>, Target_correct: <False>
+[12/05/2022 14:19:28:457] RightAnswerTask: Showing onscreen question 9
+[12/05/2022 14:19:28:506] Camera angle: 265.5344
+[12/05/2022 14:19:28:590] Camera angle: 259.6596
+[12/05/2022 14:19:28:646] left released
+[12/05/2022 14:19:31:156] RightAnswerTask: Correct answer 9 logged (Distractor correct, D pressed)
+[12/05/2022 14:19:32:461] Video time: 264
+[12/05/2022 14:19:35:421] left pressed
+[12/05/2022 14:19:35:446] Camera angle: 253.9767
+[12/05/2022 14:19:35:520] Camera angle: 248.7579
+[12/05/2022 14:19:35:593] Camera angle: 243.634
+[12/05/2022 14:19:35:666] Camera angle: 238.5124
+[12/05/2022 14:19:35:740] Camera angle: 233.3541
+[12/05/2022 14:19:35:822] Camera angle: 227.6609
+[12/05/2022 14:19:35:901] Camera angle: 222.14
+[12/05/2022 14:19:35:973] Camera angle: 217.0542
+[12/05/2022 14:19:36:45] Camera angle: 212.0426
+[12/05/2022 14:19:36:117] Camera angle: 206.994
+[12/05/2022 14:19:36:195] Camera angle: 201.5302
+[12/05/2022 14:19:36:273] Camera angle: 196.0627
+[12/05/2022 14:19:36:353] Camera angle: 190.4596
+[12/05/2022 14:19:36:431] Camera angle: 185.0109
+[12/05/2022 14:19:36:509] Camera angle: 179.5267
+[12/05/2022 14:19:36:588] Camera angle: 174.0203
+[12/05/2022 14:19:36:668] Camera angle: 168.4674
+[12/05/2022 14:19:36:745] Camera angle: 162.9776
+[12/05/2022 14:19:36:817] Camera angle: 157.9765
+[12/05/2022 14:19:36:895] Camera angle: 152.531
+[12/05/2022 14:19:36:974] Camera angle: 147.0407
+[12/05/2022 14:19:37:13] left released
+[12/05/2022 14:19:37:177] left pressed
+[12/05/2022 14:19:37:217] Camera angle: 141.6008
+[12/05/2022 14:19:37:295] Camera angle: 136.1038
+[12/05/2022 14:19:37:370] Camera angle: 130.9143
+[12/05/2022 14:19:37:443] Camera angle: 125.7784
+[12/05/2022 14:19:37:452] Video time: 269
+[12/05/2022 14:19:37:519] Camera angle: 120.5225
+[12/05/2022 14:19:37:590] Camera angle: 115.4355
+[12/05/2022 14:19:37:668] Camera angle: 110.0161
+[12/05/2022 14:19:37:746] Camera angle: 104.5644
+[12/05/2022 14:19:37:819] Camera angle: 99.45074
+[12/05/2022 14:19:37:899] Camera angle: 93.87019
+[12/05/2022 14:19:37:982] Camera angle: 88.08145
+[12/05/2022 14:19:38:58] Camera angle: 82.77346
+[12/05/2022 14:19:38:135] Camera angle: 77.36925
+[12/05/2022 14:19:38:208] Camera angle: 72.18772
+[12/05/2022 14:19:38:285] Camera angle: 66.8293
+[12/05/2022 14:19:38:360] Camera angle: 61.58034
+[12/05/2022 14:19:38:436] Camera angle: 56.28891
+[12/05/2022 14:19:38:513] Camera angle: 50.91233
+[12/05/2022 14:19:38:572] left released
+[12/05/2022 14:19:38:801] left pressed
+[12/05/2022 14:19:38:816] Camera angle: 45.60353
+[12/05/2022 14:19:38:891] Camera angle: 40.32498
+[12/05/2022 14:19:38:969] Camera angle: 34.81141
+[12/05/2022 14:19:39:43] Camera angle: 29.68025
+[12/05/2022 14:19:39:118] Camera angle: 24.48658
+[12/05/2022 14:19:39:202] Camera angle: 18.57538
+[12/05/2022 14:19:39:275] Camera angle: 13.49241
+[12/05/2022 14:19:39:347] Camera angle: 8.381733
+[12/05/2022 14:19:39:364] left released
+[12/05/2022 14:19:42:403] right pressed
+[12/05/2022 14:19:42:443] Video time: 274
+[12/05/2022 14:19:42:468] Camera angle: 14.23453
+[12/05/2022 14:19:42:542] Camera angle: 19.42169
+[12/05/2022 14:19:42:617] Camera angle: 24.65814
+[12/05/2022 14:19:42:700] Camera angle: 30.47977
+[12/05/2022 14:19:42:773] Camera angle: 35.57921
+[12/05/2022 14:19:42:846] Camera angle: 40.72704
+[12/05/2022 14:19:42:919] Camera angle: 45.82013
+[12/05/2022 14:19:43:3] Camera angle: 51.67708
+[12/05/2022 14:19:43:77] Camera angle: 56.83729
+[12/05/2022 14:19:43:150] Camera angle: 61.97355
+[12/05/2022 14:19:43:234] Camera angle: 67.87214
+[12/05/2022 14:19:43:308] Camera angle: 73.05285
+[12/05/2022 14:19:43:383] Camera angle: 78.2963
+[12/05/2022 14:19:43:467] Camera angle: 84.13187
+[12/05/2022 14:19:43:539] Camera angle: 89.21566
+[12/05/2022 14:19:43:614] Camera angle: 94.44127
+[12/05/2022 14:19:43:687] Camera angle: 99.6057
+[12/05/2022 14:19:43:771] Camera angle: 105.4362
+[12/05/2022 14:19:43:845] Camera angle: 110.6484
+[12/05/2022 14:19:43:870] right released
+[12/05/2022 14:19:46:475] left pressed
+[12/05/2022 14:19:46:546] Camera angle: 105.6164
+[12/05/2022 14:19:46:624] Camera angle: 100.124
+[12/05/2022 14:19:46:703] Camera angle: 94.63707
+[12/05/2022 14:19:46:782] Camera angle: 89.12
+[12/05/2022 14:19:46:860] Camera angle: 83.64399
+[12/05/2022 14:19:46:932] Camera angle: 78.62659
+[12/05/2022 14:19:47:10] Camera angle: 73.15134
+[12/05/2022 14:19:47:86] Camera angle: 67.8012
+[12/05/2022 14:19:47:165] Camera angle: 62.29696
+[12/05/2022 14:19:47:181] left released
+[12/05/2022 14:19:47:457] Video time: 279
+[12/05/2022 14:19:47:746] left pressed
+[12/05/2022 14:19:47:806] Camera angle: 57.00341
+[12/05/2022 14:19:47:881] Camera angle: 51.70247
+[12/05/2022 14:19:47:957] Camera angle: 46.39054
+[12/05/2022 14:19:48:33] Camera angle: 41.09279
+[12/05/2022 14:19:48:110] Camera angle: 35.70948
+[12/05/2022 14:19:48:185] Camera angle: 30.43092
+[12/05/2022 14:19:48:261] Camera angle: 25.08654
+[12/05/2022 14:19:48:337] Camera angle: 19.78114
+[12/05/2022 14:19:48:413] Camera angle: 14.44798
+[12/05/2022 14:19:48:458] Quiz question: <How many countries are there in the Southern Hemisphere>, Target: <Emma>, Distractor: <Paul>, Target_Answer: <35>, Distractor_Answer: <32>, Target_correct: <False>
+[12/05/2022 14:19:48:458] RightAnswerTask: Showing onscreen question 10
+[12/05/2022 14:19:48:489] Camera angle: 9.199654
+[12/05/2022 14:19:48:564] Camera angle: 3.879654
+[12/05/2022 14:19:48:640] Camera angle: 358.5766
+[12/05/2022 14:19:48:715] Camera angle: 353.3212
+[12/05/2022 14:19:48:792] Camera angle: 347.9507
+[12/05/2022 14:19:48:864] Camera angle: 342.927
+[12/05/2022 14:19:48:935] Camera angle: 337.9153
+[12/05/2022 14:19:48:993] left released
+[12/05/2022 14:19:52:448] Video time: 284
+[12/05/2022 14:19:54:24] RightAnswerTask: Correct answer 10 logged (Distractor correct, A pressed)
+[12/05/2022 14:19:56:134] right pressed
+[12/05/2022 14:19:56:243] Camera angle: 343.4009
+[12/05/2022 14:19:56:321] Camera angle: 348.8669
+[12/05/2022 14:19:56:393] Camera angle: 353.9123
+[12/05/2022 14:19:56:470] Camera angle: 359.3259
+[12/05/2022 14:19:56:542] Camera angle: 4.328788
+[12/05/2022 14:19:56:619] Camera angle: 9.781896
+[12/05/2022 14:19:56:698] Camera angle: 15.27299
+[12/05/2022 14:19:56:769] right released
+[12/05/2022 14:19:57:229] right pressed
+[12/05/2022 14:19:57:244] Camera angle: 20.54885
+[12/05/2022 14:19:57:322] Camera angle: 25.96056
+[12/05/2022 14:19:57:400] Camera angle: 31.42485
+[12/05/2022 14:19:57:432] Video time: 289
+[12/05/2022 14:19:57:477] Camera angle: 36.87136
+[12/05/2022 14:19:57:554] Camera angle: 42.29008
+[12/05/2022 14:19:57:562] right released
+[12/05/2022 14:19:57:794] right pressed
+[12/05/2022 14:19:57:802] Video finished
+[12/05/2022 14:19:57:861] Camera angle: 47.53548
+[12/05/2022 14:19:57:934] Camera angle: 52.73442
+[12/05/2022 14:19:58:16] Camera angle: 58.47596
+[12/05/2022 14:19:58:92] Camera angle: 63.74764
+[12/05/2022 14:19:58:164] Camera angle: 68.78799
+[12/05/2022 14:19:58:238] Camera angle: 73.95758
+[12/05/2022 14:19:58:323] Camera angle: 79.91158
+[12/05/2022 14:19:58:397] Camera angle: 85.06985
+[12/05/2022 14:19:58:476] Camera angle: 90.67611
+[12/05/2022 14:19:58:542] right released
+[12/05/2022 14:19:59:266] right pressed
+[12/05/2022 14:19:59:276] Camera angle: 95.68185
+[12/05/2022 14:19:59:352] Camera angle: 101.0719
+[12/05/2022 14:19:59:430] Camera angle: 106.5116
+[12/05/2022 14:19:59:509] Camera angle: 112.0374
+[12/05/2022 14:19:59:587] Camera angle: 117.4821
+[12/05/2022 14:19:59:665] Camera angle: 122.9514
+[12/05/2022 14:19:59:743] Camera angle: 128.3873
+[12/05/2022 14:19:59:821] Camera angle: 133.8293
+[12/05/2022 14:19:59:898] Camera angle: 139.2293
+[12/05/2022 14:19:59:976] Camera angle: 144.7017
+[12/05/2022 14:20:00:54] Camera angle: 150.1236
+[12/05/2022 14:20:00:97] right released
+[12/05/2022 14:20:00:376] right pressed
+[12/05/2022 14:20:00:409] Camera angle: 155.6504
+[12/05/2022 14:20:00:487] Camera angle: 161.1131
+[12/05/2022 14:20:00:565] Camera angle: 166.5616
+[12/05/2022 14:20:00:643] Camera angle: 172.0022
+[12/05/2022 14:20:00:721] Camera angle: 177.5056
+[12/05/2022 14:20:00:799] Camera angle: 182.8871
+[12/05/2022 14:20:00:877] Camera angle: 188.3475
+[12/05/2022 14:20:00:956] Camera angle: 193.8861
+[12/05/2022 14:20:01:32] Camera angle: 199.2492
+[12/05/2022 14:20:01:101] right released
+[12/05/2022 14:20:01:405] right pressed
+[12/05/2022 14:20:01:414] Camera angle: 204.6816
+[12/05/2022 14:20:01:492] Camera angle: 210.1343
+[12/05/2022 14:20:01:552] right released
+[12/05/2022 14:20:02:335] right pressed
+[12/05/2022 14:20:02:353] Camera angle: 215.5988
+[12/05/2022 14:20:02:429] Camera angle: 220.9918
+[12/05/2022 14:20:02:508] Camera angle: 226.5116
+[12/05/2022 14:20:02:543] right released
+[12/05/2022 14:20:10:333] Escape pressed during experiment
+[12/05/2022 14:20:10:334] Log creation for experiment proper...

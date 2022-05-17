@@ -1,0 +1,77 @@
+[07/04/2022 12:12:23:248] Participant ID: 6
+[07/04/2022 12:12:23:248] Session: Actual
+[07/04/2022 12:12:23:248] Scene: Scene 1
+[07/04/2022 12:12:23:248] Audio: Mono
+[07/04/2022 12:12:23:248] Loading video from file: C:/windows_build/Videos/Scene1.mp4
+[07/04/2022 12:12:23:248] Got SAGAT times: 217s and 292s
+[07/04/2022 12:12:23:248] RightAnswerTask: Ready
+[07/04/2022 12:14:07:397] Quiz question: <Which European city hosted the 1936 Summer Olympics>, Target: <Annie>, Distractor: <Maria>, Target_Answer: <London>, Distractor_Answer: <Berlin>, Target_correct: <False>
+[07/04/2022 12:14:07:397] RightAnswerTask: Showing onscreen question 1
+[07/04/2022 12:14:11:219] RightAnswerTask: Correct answer 1 logged (Distractor correct, A pressed)
+[07/04/2022 12:14:34:378] Quiz question: <When is World Literacy Day celebrated>, Target: <John>, Distractor: <Susan>, Target_Answer: <October 7>, Distractor_Answer: <September 8>, Target_correct: <False>
+[07/04/2022 12:14:34:378] RightAnswerTask: Showing onscreen question 2
+[07/04/2022 12:14:38:365] RightAnswerTask: Correct answer 2 logged (Distractor correct, D pressed)
+[07/04/2022 12:15:00:390] Quiz question: <How far is the target in Olympic Archery>, Target: <John>, Distractor: <Annie>, Target_Answer: <70 metres>, Distractor_Answer: <80 metres>, Target_correct: <True>
+[07/04/2022 12:15:00:390] RightAnswerTask: Showing onscreen question 3
+[07/04/2022 12:15:03:421] RightAnswerTask: Correct answer 3 logged (Target correct, A pressed)
+[07/04/2022 12:15:25:386] Quiz question: <What was invented by James Dewer in 1872>, Target: <John>, Distractor: <Susan>, Target_Answer: <Steam pump>, Distractor_Answer: <Thermos flask>, Target_correct: <False>
+[07/04/2022 12:15:25:386] RightAnswerTask: Showing onscreen question 4
+[07/04/2022 12:15:29:295] RightAnswerTask: Correct answer 4 logged (Distractor correct, D pressed)
+[07/04/2022 12:15:48:388] Quiz question: <Where is the largest bowlilng alley>, Target: <Elizabeth>, Distractor: <Maria>, Target_Answer: <Japan>, Distractor_Answer: <Minnesota>, Target_correct: <True>
+[07/04/2022 12:15:48:388] RightAnswerTask: Showing onscreen question 5
+[07/04/2022 12:15:50:351] RightAnswerTask: Correct answer 5 logged (Target correct, A pressed)
+[07/04/2022 12:16:00:393] Starting SAGAT 1
+[07/04/2022 12:16:00:394] SAGAT question loaded: "Who last answered correctly?" Answers: Carlos ; Susan ; Maria ; [Elizabeth] ; Annie ; John ; )
+[07/04/2022 12:16:09:72] Toggle pressed: Elizabeth
+[07/04/2022 12:16:10:591] SAGAT answer given: "Elizabeth" (correct; "Elizabeth")
+[07/04/2022 12:16:10:591] SAGAT question loaded: "What is the colour of the quiz master's shirt?" Answers: [Brown] ; White ; Black ; Green ; Yellow ; Blue ; )
+[07/04/2022 12:16:20:356] Toggle pressed: I don't know
+[07/04/2022 12:16:29:696] Toggle pressed: Brown
+[07/04/2022 12:16:31:495] SAGAT answer given: "Brown" (correct; "Brown")
+[07/04/2022 12:16:31:496] SAGAT question loaded: "Identify one person who was in your field of view just before the simulation paused." Answers: Susan ; Maria ; John ; Annie ; Elizabeth ; Carlos ; )
+[07/04/2022 12:16:41:483] Toggle pressed: Carlos
+[07/04/2022 12:16:43:102] SAGAT answer given: "Carlos" (correct; "Carlos|John|Maria")
+[07/04/2022 12:16:43:103] SAGAT question loaded: "What was the most recent quiz question?" Answers: [Where is the largest bowlilng alley] ; What continent covers four hemispheres? ; How far is the target in Olympic Archery ; What was invented by James Dewer in 1872 ; What pigment is mercurial sulfate? ; When is World Literacy Day celebrated ; )
+[07/04/2022 12:17:27:685] Toggle pressed: What was invented by James Dewer in 1872
+[07/04/2022 12:17:30:623] Toggle pressed: Where is the largest bowlilng alley
+[07/04/2022 12:17:30:623] Toggle pressed: Where is the largest bowlilng alley
+[07/04/2022 12:17:31:676] SAGAT answer given: "Where is the largest bowlilng alley" (correct; "Where is the largest bowlilng alley")
+[07/04/2022 12:17:31:676] SAGAT question loaded: "Who is the quiz master?" Answers: Annie ; [Carlos] ; Maria ; Susan ; Elizabeth ; John ; )
+[07/04/2022 12:17:34:117] Toggle pressed: Carlos
+[07/04/2022 12:17:35:317] SAGAT answer given: "Carlos" (correct; "Carlos")
+[07/04/2022 12:17:35:317] SAGAT Complete
+[07/04/2022 12:17:49:327] Quiz question: <Who was the first Tsar of Russia>, Target: <Susan>, Distractor: <John>, Target_Answer: <Ivan the Terrible>, Distractor_Answer: <Catherine the Great>, Target_correct: <True>
+[07/04/2022 12:17:49:327] RightAnswerTask: Showing onscreen question 6
+[07/04/2022 12:17:53:640] RightAnswerTask: Correct answer 6 logged (Target correct, A pressed)
+[07/04/2022 12:18:15:306] Quiz question: <Where is the oldest tree in the world>, Target: <Elizabeth>, Distractor: <Maria>, Target_Answer: <Colorado>, Distractor_Answer: <California>, Target_correct: <False>
+[07/04/2022 12:18:15:306] RightAnswerTask: Showing onscreen question 7
+[07/04/2022 12:18:18:65] RightAnswerTask: Correct answer 7 logged (Distractor correct, A pressed)
+[07/04/2022 12:18:39:306] Quiz question: <What is the tallest mountain in Canada>, Target: <Annie>, Distractor: <John>, Target_Answer: <Mount Columbia>, Distractor_Answer: <Mount Logan>, Target_correct: <False>
+[07/04/2022 12:18:39:306] RightAnswerTask: Showing onscreen question 8
+[07/04/2022 12:18:43:981] RightAnswerTask: Correct answer 8 logged (Distractor correct, D pressed)
+[07/04/2022 12:18:50:317] Starting SAGAT 2
+[07/04/2022 12:18:50:318] SAGAT question loaded: "Who is sitting two seats to the right of the quiz master (your right)?" Answers: Maria ; Carlos ; Annie ; [Elizabeth] ; Susan ; John ; )
+[07/04/2022 12:19:00:906] Toggle pressed: John
+[07/04/2022 12:19:02:262] SAGAT answer given: "John" (incorrect; "Elizabeth")
+[07/04/2022 12:19:02:263] SAGAT question loaded: "What is the colour of the quiz master's shirt?" Answers: Green ; Black ; [Brown] ; Yellow ; White ; Blue ; )
+[07/04/2022 12:19:06:767] Toggle pressed: Brown
+[07/04/2022 12:19:07:486] SAGAT answer given: "Brown" (correct; "Brown")
+[07/04/2022 12:19:07:486] SAGAT question loaded: "Who is sitting left of the quiz master (your left)?" Answers: John ; Carlos ; Annie ; [Maria] ; Elizabeth ; Susan ; )
+[07/04/2022 12:19:14:310] Toggle pressed: Susan
+[07/04/2022 12:19:15:238] SAGAT answer given: "Susan" (incorrect; "Maria")
+[07/04/2022 12:19:15:239] SAGAT question loaded: "Who last answered incorrectly?" Answers: [Annie] ; Elizabeth ; Susan ; John ; Carlos ; Maria ; )
+[07/04/2022 12:19:18:591] Toggle pressed: John
+[07/04/2022 12:19:19:653] SAGAT answer given: "John" (incorrect; "Annie")
+[07/04/2022 12:19:19:654] SAGAT question loaded: "What kind of social event is taking place here?" Answers: Debate ; Exam ; Presentation ; Focus Group ; [Quiz] ; Workshop ; )
+[07/04/2022 12:19:23:647] Toggle pressed: Quiz
+[07/04/2022 12:19:25:790] SAGAT answer given: "Quiz" (correct; "Quiz")
+[07/04/2022 12:19:25:790] SAGAT Complete
+[07/04/2022 12:19:39:766] Quiz question: <Who wrote Flowers for Algernon>, Target: <Elizabeth>, Distractor: <Maria>, Target_Answer: <Daniel Keyes>, Distractor_Answer: <Isaac Asimov>, Target_correct: <True>
+[07/04/2022 12:19:39:766] RightAnswerTask: Showing onscreen question 9
+[07/04/2022 12:19:43:469] RightAnswerTask: Correct answer 9 logged (Target correct, A pressed)
+[07/04/2022 12:20:03:765] Quiz question: <What colour is the Mallow flower>, Target: <Susan>, Distractor: <John>, Target_Answer: <Pink>, Distractor_Answer: <Purple>, Target_correct: <False>
+[07/04/2022 12:20:03:765] RightAnswerTask: Showing onscreen question 10
+[07/04/2022 12:20:06:254] RightAnswerTask: Correct answer 10 logged (Distractor correct, D pressed)
+[07/04/2022 12:20:07:168] Video finished
+[07/04/2022 12:20:22:496] Escape pressed during experiment
+[07/04/2022 12:20:22:500] Log creation for experiment proper...
