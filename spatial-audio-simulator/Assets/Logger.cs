@@ -58,12 +58,31 @@ public class Logger : MonoBehaviour
         else Debug.Log("Not logged: "+message);
     }
 
+    public void LogBypass(string message)
+    {
+        message = "["+ System.DateTime.Now + ":"+System.DateTime.Now.Millisecond + "] " + message;
+
+        //message = "["+ System.DateTime.Now + ":"+System.DateTime.Now.Millisecond + "] " + message;
+        Debug.Log("Logged (bypass): "+message);
+        this.logged_data += message+"\n";
+
+
+    }
+
+    public void WriteOut(string message)
+    {
+        LogBypass(message);
+        WriteOut();
+    }
+
     public void WriteOut()
     {
 
-        if (!wroteOut && !TestParameters.trialSession)
+        if (!wroteOut)
         {
           // Find filename
+          LogBypass("Log creation for "+(TestParameters.trialSession ? "trial session..." : "experiment proper..."));
+
           Debug.Log("Writing out");
           string file = Application.dataPath;
           string[] pathArray = file.Split('/');
@@ -80,7 +99,7 @@ public class Logger : MonoBehaviour
           Debug.Log("Writing out "+logged_data.Length+" characters to "+file);
 
           System.IO.File.WriteAllText(file, logged_data);
-          wroteOut = true;
+          if (!TestParameters.trialSession)  wroteOut = true;
         }
     }
 

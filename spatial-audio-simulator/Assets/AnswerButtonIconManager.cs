@@ -7,11 +7,14 @@ public class AnswerButtonIconManager : MonoBehaviour
 {
 
     public Sprite[] actorIcons;
+    public int smallAmount = 30;
+    public int smallTopValue = 0;
 
     // Start is called before the first frame update
     void Start()
     {
-      
+        smallTopValue = 0;
+          //smallTopValue = -t.rect.height + smallAmount;
     }
 
     // Update is called once per frame
@@ -35,15 +38,15 @@ public class AnswerButtonIconManager : MonoBehaviour
                     if (icon != null)
                     {
                         // ok we gottem. change icon and lower text position
-                        children.gameObject.GetComponent<Image>().sprite = icon;
-                        children.gameObject.GetComponent<Image>().enabled = true;
-                        SetTop(nameText.transform.GetComponent<RectTransform>(), -60);
+                        children.gameObject.GetComponentInChildren<Image>().sprite = icon;
+                        children.gameObject.GetComponentInChildren<Image>().enabled = true;
+                        SetTopFromBottom(nameText.transform.GetComponent<RectTransform>());
 
                     }
                     else
                     {
-                        children.gameObject.GetComponent<Image>().enabled = false;
-                        SetTop(nameText.transform.GetComponent<RectTransform>(), 0);
+                        children.gameObject.GetComponentInChildren<Image>().enabled = false;
+                        ResetTop(nameText.transform.GetComponent<RectTransform>());
                     }
                 }
             }
@@ -71,8 +74,24 @@ public class AnswerButtonIconManager : MonoBehaviour
     }
 
 
+    public void SetTopFromBottom(RectTransform t)
+    {
+        Debug.Log("Rect height: "+t.rect.height+", smallTopValue = "+smallTopValue );
+
+        if (smallTopValue == 0)
+        {
+            Debug.Log("Resetting smallTopValue (was "+smallTopValue+")");
+            smallTopValue = (int)(-t.rect.height + smallAmount);
+        }
+        SetTop(t, smallTopValue);
+    }
+
     public void SetTop(RectTransform t, float top){
         t.offsetMax = new Vector2(t.offsetMax.x, top);
+    }
+
+    public void ResetTop(RectTransform t){
+        t.offsetMax = new Vector2(t.offsetMax.x, 0);
     }
 
     [ContextMenu("Make Top Small")]
@@ -85,7 +104,7 @@ public class AnswerButtonIconManager : MonoBehaviour
                 {
                     // Got the icon here, now do stuff
                     Text nameText = answerToggle.GetComponentInChildren<Text>();
-                    SetTop(nameText.transform.GetComponent<RectTransform>(), -60);
+                    SetTopFromBottom(nameText.transform.GetComponent<RectTransform>());
 
                 }
             }
@@ -103,7 +122,7 @@ public class AnswerButtonIconManager : MonoBehaviour
                 {
                     // Got the icon here, now do stuff
                     Text nameText = answerToggle.GetComponentInChildren<Text>();
-                    SetTop(nameText.transform.GetComponent<RectTransform>(), 0);
+                    ResetTop(nameText.transform.GetComponent<RectTransform>());
 
                 }
             }

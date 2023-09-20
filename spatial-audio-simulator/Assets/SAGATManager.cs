@@ -58,6 +58,8 @@ public class SAGATManager : MonoBehaviour
         toggleGroup = gameObject.GetComponentInChildren<ToggleGroup>();
         currentQuestions = new List<SAGATQuestion>();
         alreadyAsked = new List<int>();
+
+        //cameraTurner = GameObject.GetComponent<CameraTurner>();
     }
 
     public void Toggle()
@@ -206,7 +208,7 @@ public class SAGATManager : MonoBehaviour
         }
 
         // Log the answer
-        bool answerCorrect = (answer == currentQuestion.CorrectAnswer);
+        bool answerCorrect = (currentQuestion.CorrectAnswer.Contains(answer));
         Logger.Instance.Log("SAGAT answer given: \""+answer+"\" ("+ (answerCorrect ? "correct" : "incorrect") +"; \""+currentQuestion.CorrectAnswer+"\")");
 
         // either load the next sagat question or fade back to the video
@@ -246,7 +248,7 @@ public class SAGATManager : MonoBehaviour
 
         Timekeeper.ClipQuestion[] cqs = Timekeeper.Instance.GetAllPriorQuestions();
         Timekeeper.ClipQuestion lastQuestion = Timekeeper.Instance.GetLastQuestion();
-        string name;
+        //string name;
         //int count;
 
         // Don't repeat 4
@@ -257,115 +259,70 @@ public class SAGATManager : MonoBehaviour
         // ok. this is going to be long
         switch(type){
           case 1: // Case 1:
-            q.Question = "Which direction is your field of view currently pointing towards?";
+            q.Question = "Identify one person who was in your field of view just before the simulation paused.";
             // Don't bother making a valid answer for this, we'll do it after
 
             // Now this will work as is, but let's see if we can find the correct answer without too much difficulty
 
-            string n = "Towards the TV Screen";
-            string w = "Towards the windows";
-            string s = "Towards the back wall (opposite TV)";
-            string e = "Towards the whiteboards";
-
-            q.Answers = new string[]{n,e,s,w, "Towards the ceiling", "Towards the floor"};
+            q.Answers = AllNames();
             shuffle(q.Answers);
 
             float viewAngle = cameraTurner.transform.eulerAngles.y;
+            int position = 0;
 
-            if (viewAngle > 315 && viewAngle <= 360 || viewAngle >= 0 && viewAngle <= 45){
-                q.CorrectAnswer = n;
+            if (viewAngle > 330 && viewAngle <= 360 || viewAngle >= 0 && viewAngle <= 30){
+                position = 5;
             }
-            else if (viewAngle > 45 && viewAngle <= 135){
-                q.CorrectAnswer = e;
+            else if (viewAngle > 30 && viewAngle <= 90){
+                position = 0;
             }
-            else if (viewAngle > 135 && viewAngle <= 225){
-                q.CorrectAnswer = s;
+            else if (viewAngle > 90 && viewAngle <= 150){
+                position = 1;
             }
-            else if (viewAngle > 225 && viewAngle <= 315){
-                q.CorrectAnswer = e;
+            else if (viewAngle > 150 && viewAngle <= 210){
+                position = 2;
+            }
+            else if (viewAngle > 210 && viewAngle <= 270){
+                position = 3;
+            }
+            else if (viewAngle > 270 && viewAngle <= 330){
+                position = 4;
             }
             else
             {
                 Debug.LogError("Unrecognised current angle: "+viewAngle);
             }
 
-            break;
-          case 2:
-            q.Question = "What answer did [name] give last?";
-            // take pool of most recent answers (correct and incorrect), and add all answers for qs participant was in
-            // first, pick a random name
-
-            name = RandomContestant();
-
-            q.Question = q.Question.Replace( "[name]", name );
-            List<string> potentialAnswers = new List<string>();
-
-            bool gottem = false;
-            q.CorrectAnswer = name+" did not answer any questions";
-            for (int i = cqs.Length-1; i >= 0; i--)
-            {
-                if (!gottem)
-                {
-                    if (cqs[i].target == name)
-                    {
-                        q.CorrectAnswer = cqs[i].targetAnswer;
-                        gottem = true;
-                    }
-
-                    else if (cqs[i].distractor == name)
-                    {
-                        q.CorrectAnswer = cqs[i].distractorAnswer;
-                        gottem = true;
-                    }
-
-                    else
-                    {
-                        potentialAnswers.Add(cqs[i].distractorAnswer);
-                        potentialAnswers.Add(cqs[i].targetAnswer);
-                    }
-                }
-                else
-                {
-                    potentialAnswers.Add(cqs[i].distractorAnswer);
-                    potentialAnswers.Add(cqs[i].targetAnswer);
-                }
-            }
-            int m = 0;
-            while (m<5 && m<potentialAnswers.Count){
-                string currentEntry = potentialAnswers[m];
-
-                //Debug.Log("Index: "+m+" current entry: "+currentEntry);
-                q.Answers[m] = currentEntry;
-
-                m++;
-            }
-            if (m<5){
-                q.Answers[m] = "7";
-                m++;
-            }
-
-            if (m<5){
-                q.Answers[m] = "Europe";
-                m++;
-            }
-
-            if (m<5){
-                q.Answers[m] = "A tiger";
-                m++;
-            }
-            if (m<5){
-                q.Answers[m] = "France";
-                m++;
-            }
-            if (m<5){
-                q.Answers[m] = "1992";
-                m++;
-            }
-
-            q.Answers[5] = q.CorrectAnswer;
-            shuffle(q.Answers);
+            q.CorrectAnswer = AllNames()[position];
+            // Add adjacent people (so its a chill question)
+            q.CorrectAnswer += "|"+AllNames()[(position+1)%6];
+            q.CorrectAnswer += "|"+AllNames()[(position-1)%6];
 
             break;
+
+            case 2:
+              //different (l/r) for both sagat queries
+              //Random.value > 0.5f
+              q.Question = "Who is sitting two seats to the [l/r] of the quiz master (your [l/r])?";
+
+              string direction;
+              if (alreadyDidDirection == "left") direction = "right";
+              else if (alreadyDidDirection == "right") direction = "left";
+              else {
+                  direction = Random.value > 0.5f ? "left" : "right";
+                  alreadyDidDirection = direction;
+              }
+
+              q.Question = q.Question.Replace("[l/r]",direction);
+
+              if (direction == "left") q.CorrectAnswer = clip1Selected ? "Susan" : "Carol";
+              else q.CorrectAnswer = clip1Selected ? "Elizabeth" : "Emma";
+
+              q.Answers = AllNames();
+              shuffle(q.Answers);
+
+
+              break;
           case 3: // REQUIREMENT: 6 or more questions
             q.Question = "What was the most recent quiz question?";
             //take pool of all questions asked to date
@@ -413,28 +370,13 @@ public class SAGATManager : MonoBehaviour
             break;
 
           case 5:
-            q.Question = "Who has been asked to answer the most amout of times?";
-            q.Answers = AllNames();
+            q.Question = "What is the colour of the quiz master's shirt?";
 
-            Dictionary<string,int> timesAsked = new Dictionary<string, int>();
-            string mostAsked = q.Answers[0];
+            q.Answers = new string[]{"Brown","Green","Blue","Yellow","White","Black"};
+            shuffle(q.Answers);
 
-            // instantiate
-            foreach (string a in q.Answers){
-                timesAsked[a] = 0;
-            }
-
-            // look through all prior answers
-            foreach (Timekeeper.ClipQuestion c in cqs){
-                timesAsked[c.target]++;
-            }
-
-            foreach (string a in q.Answers){
-                if (timesAsked[a] > timesAsked[mostAsked]){
-                     q.CorrectAnswer = a;
-                } else if (timesAsked[a] == timesAsked[mostAsked])
-                     q.CorrectAnswer += "|"+a;
-            }
+            if (clip1Selected) q.CorrectAnswer = "Brown";
+            else q.CorrectAnswer = "Green";
 
             shuffle(q.Answers);
 
@@ -445,17 +387,17 @@ public class SAGATManager : MonoBehaviour
             //Random.value > 0.5f
             q.Question = "Who is sitting [l/r] of the quiz master (your [l/r])?";
 
-            string direction;
-            if (alreadyDidDirection == "left") direction = "right";
-            else if (alreadyDidDirection == "right") direction = "left";
+            string direction2;
+            if (alreadyDidDirection == "left") direction2 = "right";
+            else if (alreadyDidDirection == "right") direction2 = "left";
             else {
-                direction = Random.value > 0.5f ? "left" : "right";
-                alreadyDidDirection = direction;
+                direction2 = Random.value > 0.5f ? "left" : "right";
+                alreadyDidDirection = direction2;
             }
 
-            q.Question = q.Question.Replace("[l/r]",direction);
+            q.Question = q.Question.Replace("[l/r]",direction2);
 
-            if (direction == "left") q.CorrectAnswer = clip1Selected ? "Maria" : "Paul";
+            if (direction2 == "left") q.CorrectAnswer = clip1Selected ? "Maria" : "Paul";
             else q.CorrectAnswer = clip1Selected ? "John" : "Michael";
 
             q.Answers = AllNames();
@@ -471,7 +413,7 @@ public class SAGATManager : MonoBehaviour
             break;
 
           case 8:
-            q.Question = "What is the name of the quiz master?";
+            q.Question = "Who is the quiz master?";
             q.CorrectAnswer = clip1Selected ? quizMaster1 : quizMaster2;
             q.Answers = AllNames();
             shuffle(q.Answers);
@@ -606,7 +548,7 @@ public class SAGATManager : MonoBehaviour
             if (i >= 6) break;
         }
 
-        transform.Find("Question").GetComponentInChildren<Text>().text = q.Question;
+        transform.Find("SAGAT").Find("Question").GetComponentInChildren<Text>().text = q.Question;
 
         string aStr = "";
         foreach (string s in q.Answers){

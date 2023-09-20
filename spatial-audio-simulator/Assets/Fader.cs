@@ -79,8 +79,11 @@ public class Fader : MonoBehaviour
     public void FinishedDisplay()
     {
         // First hide gui elements
-        transform.Find("Questionnaire").gameObject.SetActive(false);
-        GetComponentInChildren<Text>().text = "Session complete";
+        CanvasGroup SAGATCanvas = transform.Find("SAGAT").GetComponent<CanvasGroup>();
+        SAGATCanvas.alpha = 0f;
+        SAGATCanvas.interactable = false;
+        SAGATCanvas.blocksRaycasts = false;
+        GetComponentInChildren<Text>().text = TestParameters.trialSession ? "" : "Experiment complete";
         FadeIn();
     }
 

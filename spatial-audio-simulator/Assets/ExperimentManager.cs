@@ -20,9 +20,7 @@ public class ExperimentManager : MonoBehaviour
 
             return instance;
         }
-
     }
-
 
     public Camera userCamera;
     public AudioSource audioSource;
@@ -88,18 +86,27 @@ public class ExperimentManager : MonoBehaviour
     [HideInInspector]
     public string videoExtension = "webm";
 
-
     void Awake()
     {
         TestParameters.trialSession = trialSession;
-    }
 
-    // Start is called before the first frame update
-    void Start()
-    {
         // Find if Windows or Linux
-        if (Application.isEditor) videoExtension = "webm";
+        if (Application.isEditor)
+        {
+          Debug.Log("Editor detected, going webm");
+          videoExtension = "webm";
+        }
         else videoExtension = "mp4";
+
+        #if (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
+            Debug.Log("Windows detected, going mp4");
+            videoExtension = "mp4";
+        #endif
+
+        #if UNITY_STANDALONE_LINUX
+            Debug.Log("Standalone Linux detected, going webm");
+            videoExtension = "webm";
+        #endif
 
 
         if (videoClip1 == null || videoClip2 == null) usingClip = false;
@@ -168,7 +175,6 @@ public class ExperimentManager : MonoBehaviour
                 //Debug.LogWarning("what the logger said");
                 clip1First = (Random.value > 0.5f);
                 mono = (Random.value > 0.5f);
-                trialSession = false;
                 break;
         }
 
@@ -182,7 +188,16 @@ public class ExperimentManager : MonoBehaviour
 
         // ... its done!!?? really?
 
-        Logger.Instance.Log("Participant ID: "+id);
+
+    }
+    // Start is called before the first frame update
+    void Start()
+    {
+
+        TestParameters.trialSession = trialSession;
+
+
+        Logger.Instance.Log("Participant ID: "+TestParameters.participantId);
         Logger.Instance.Log("Session: "+(trialSession ? "Trial" : "Actual"));
         Logger.Instance.Log("Scene: "+(clip1Selected ? "Scene 1" : "Scene 2"));
         Logger.Instance.Log("Audio: "+(forceMono ? "Mono" : "Spatial"));
@@ -196,12 +211,12 @@ public class ExperimentManager : MonoBehaviour
         {
             if (forceMono){
                 audioSource.outputAudioMixerGroup = monoMixerGroup;
-                audioSource.clip = audioClip1Mono;
+                SetAudioClip(trialSession ? audioClip1MonoTrial : audioClip1Mono);
             }
             else
             {
                 audioSource.outputAudioMixerGroup = resonanceMixerGroup;
-                audioSource.clip = audioClip1;
+                SetAudioClip(trialSession ? audioClip1Trial : audioClip1);
 
             }
 
@@ -217,7 +232,7 @@ public class ExperimentManager : MonoBehaviour
                     file += pathArray[i]+"/";
                 }
 
-                string filename = TestParameters.trialSession ? "Vids/Scene1_trial." : "Vids/Scene1.";
+                string filename = trialSession ? "Videos/Scene1_trial." : "Videos/Scene1.";
 
                 Logger.Instance.Log("Loading video from file: " + file + filename + videoExtension);
 
@@ -230,12 +245,12 @@ public class ExperimentManager : MonoBehaviour
         {
             if (forceMono){
                 audioSource.outputAudioMixerGroup = monoMixerGroup;
-                audioSource.clip = audioClip2Mono;
+                SetAudioClip(trialSession ? audioClip2MonoTrial : audioClip2Mono);
             }
             else
             {
                 audioSource.outputAudioMixerGroup = resonanceMixerGroup;
-                audioSource.clip = audioClip2;
+                SetAudioClip(trialSession ? audioClip2Trial : audioClip2);
             }
 
             if (usingClip) videoPlayer.clip = videoClip2;
@@ -249,7 +264,7 @@ public class ExperimentManager : MonoBehaviour
                     file += pathArray[i]+"/";
                 }
 
-                string filename = TestParameters.trialSession ? "Vids/Scene2_trial." : "Vids/Scene2.";
+                string filename = trialSession ? "Videos/Scene2_trial." : "Videos/Scene2.";
 
 
                 Logger.Instance.Log("Loading video from file: " + file + filename + videoExtension);
@@ -281,10 +296,16 @@ public class ExperimentManager : MonoBehaviour
 
     }
 
+    public void SetAudioClip(AudioClip clip)
+    {
+        Debug.Log("Audio clip: "+clip.name);
+        audioSource.clip = clip;
+    }
+
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKey("escape"))  WrapItUp();
+        if (Input.GetKey("escape"))  WrapItUp("Escape pressed during "+(trialSession ? "trial" : "experiment"));
 
         // Preparation part 1: make sure media is ready
         if (!mediaReady){
@@ -358,7 +379,7 @@ public class ExperimentManager : MonoBehaviour
         else if (!videoOver)
         {
 
-            if ((long)videoPlayer.frameCount - videoPlayer.frame < 50)
+            if ((long)videoPlayer.frameCount - videoPlayer.frame < 20)
             {
                 // Finished, wrap it up
                 if (videoPlayer.isPrepared){
@@ -394,12 +415,17 @@ public class ExperimentManager : MonoBehaviour
         }
         else if (videoOver)
         {
-            if (canvasFader.currentlyFading == Fader.Fading.Here){
-                videoPlayer.Stop();
-                audioSource.Stop();
-                Logger.Instance.WriteOut();
+            if (canvasFader.currentlyFading == Fader.Fading.Here)
+            {
+                if (TestParameters.trialSession) WrapItUp("Video complete");
+                else
+                {
+                    videoPlayer.Stop();
+                    audioSource.Stop();
+                }
             }
-            else{
+            else
+            {
                 if (canvasFader.currentlyFading != Fader.Fading.In) canvasFader.FadeIn();
             }
         }
@@ -425,7 +451,7 @@ public class ExperimentManager : MonoBehaviour
         audioSource.Play();
     }
 
-    public void WrapItUp()
+    public void WrapItUp(string endMessage)
     {
         videoPlayer.Stop();
         audioSource.Stop();
@@ -438,7 +464,7 @@ public class ExperimentManager : MonoBehaviour
         else
         {
             // Alright pack it in boys, we're outta here
-            Logger.Instance.WriteOut();
+            Logger.Instance.WriteOut(endMessage);
             if (!Application.isEditor) System.Diagnostics.Process.GetCurrentProcess().Kill();
             Application.Quit();
         }

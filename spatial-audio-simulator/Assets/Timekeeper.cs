@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Timekeeper : MonoBehaviour
 {
@@ -72,6 +73,8 @@ public class Timekeeper : MonoBehaviour
         clip1Selected = ExperimentManager.Instance.clip1Selected;
         currentClip = clip1Selected ? clip1 : clip2;
 
+        Debug.Log("Timekeeper: Clip "+ (clip1Selected ? "1" : "2") +" selected.");
+
         scores = new Dictionary<string, int>();
         scores.Add("Carlos", 0);
         scores.Add("John", 0);
@@ -101,38 +104,58 @@ public class Timekeeper : MonoBehaviour
 
     }
 
+    void Reset()
+    {
+        if (index != 0)
+        {
+          lastTime = Time.time;
+          index = 0;
+        }
+    }
+
     // Update is called once per frame
     void Update()
     {
-        // get timestamp from video
-        time = ExperimentManager.Instance.audioSource.time;
 
-        if (time > Mathf.Round((float)lastTime+5)){
-            Logger.Instance.Log("Video time: "+(Mathf.Round((float)time * 10.0f) * 0.1f));
-            lastTime = time;
-        }
+        string sceneName = SceneManager.GetActiveScene().name;
 
-
-        if (index < currentClip.time.Length && time > currentClip.time[index])
+        if (sceneName != "PerformanceScene" && sceneName != "TrialScene")
         {
-            // Log the update
+            // transition scene, reset
+            Reset();
+        }
+        else
+        {
+            // get timestamp from video
+            time = ExperimentManager.Instance.audioSource.time;
 
-            if (currentClip.targetCorrect[index]) scores[currentClip.target[index]]++;
-            else  scores[currentClip.distractor[index]]++;
-
-            if (logQuestionWhileHappening)
-            {
-                int i = index;
-                string logstring = "Quiz question: <"+currentClip.question[i]+">, ";
-                logstring += "Target: <"+currentClip.target[i]+">, ";
-                logstring += "Distractor: <"+currentClip.distractor[i]+">, ";
-                logstring += "Target_Answer: <"+currentClip.targetAnswer[i]+">, ";
-                logstring += "Distractor_Answer: <"+currentClip.distractorAnswer[i]+">, ";
-                logstring += "Target_correct: <"+currentClip.targetCorrect[i]+">";
-                Logger.Instance.Log(logstring);
+            if (time > Mathf.Round((float)lastTime+5)){
+                Logger.Instance.Log("Video time: "+(Mathf.Round((float)time * 10.0f) * 0.1f));
+                lastTime = time;
             }
 
-            index++;
+
+            if (index < currentClip.time.Length && time > currentClip.time[index])
+            {
+                // Log the update
+
+                if (currentClip.targetCorrect[index]) scores[currentClip.target[index]]++;
+                else  scores[currentClip.distractor[index]]++;
+
+                if (logQuestionWhileHappening)
+                {
+                    int i = index;
+                    string logstring = "Quiz question: <"+currentClip.question[i]+">, ";
+                    logstring += "Target: <"+currentClip.target[i]+">, ";
+                    logstring += "Distractor: <"+currentClip.distractor[i]+">, ";
+                    logstring += "Target_Answer: <"+currentClip.targetAnswer[i]+">, ";
+                    logstring += "Distractor_Answer: <"+currentClip.distractorAnswer[i]+">, ";
+                    logstring += "Target_correct: <"+currentClip.targetCorrect[i]+">";
+                    Logger.Instance.Log(logstring);
+                }
+
+                index++;
+            }
         }
     }
 
@@ -141,9 +164,6 @@ public class Timekeeper : MonoBehaviour
         currentClip = clip1Selected ? clip1 : clip2;
     }
 
-    public void Reset(){
-        index = 0;
-    }
 
     public int GetIndex(){
       return index;
@@ -154,7 +174,6 @@ public class Timekeeper : MonoBehaviour
     }
 
     public ClipQuestion GetFullQuestion(int i){
-        Debug.Log("Getting question for index "+i);
         ClipQuestion c;
         c.time = currentClip.time[i];
         c.question = currentClip.question[i];

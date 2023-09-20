@@ -9,9 +9,12 @@ EditorBuildSettings:
     path: Assets/Scenes/Menu.unity
     guid: 49028e88932f5480ba8e6636b068b220
   - enabled: 1
+    path: Assets/Scenes/TrialScene.unity
+    guid: 931b1cb088cb36d2cb25f12b0189cf46
+  - enabled: 1
+    path: Assets/Scenes/TransitionScene.unity
+    guid: ecaa920017feb1a679c20ef6e34bb22f
+  - enabled: 1
     path: Assets/Scenes/PerformanceScene.unity
     guid: 5fba02ee65bbc543891a286685d26c75
-  - enabled: 0
-    path: Assets/Scenes/AVProVideoScene.unity
-    guid: 254bab69598f651f182c9975db200c8e
   m_configObjects: {}
